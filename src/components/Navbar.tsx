@@ -3,12 +3,14 @@
 import { useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useRouter, usePathname } from 'next/navigation';
-import { ThemeToggle } from './ThemeToggle';
+import { siteConfig } from '@/config/site';
 
 interface NavbarProps {
-  dict: Record<string, any>;
+  dict: Record<string, string>;
   lang: string;
 }
+
+const SECTION_IDS = ['hero', 'about', 'skills', 'projects', 'journey', 'technologies', 'process', 'faq', 'contact'];
 
 export function Navbar({ dict, lang }: NavbarProps) {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -20,15 +22,12 @@ export function Navbar({ dict, lang }: NavbarProps) {
   const pathname = usePathname();
 
   const navItems = [
-    { label: dict.about, href: '#about' },
-    { label: dict.skills, href: '#skills' },
-    { label: dict.services, href: '#services' },
-    { label: dict.projects, href: '#projects' },
-    { label: dict.experience, href: '#experience' },
-    { label: dict.technologies, href: '#technologies' },
-    { label: dict.process, href: '#process' },
-    { label: dict.faq, href: '#faq' },
-    { label: dict.contact, href: '#contact' },
+    { id: 'about', label: dict.about, href: '#about' },
+    { id: 'skills', label: dict.skills, href: '#skills' },
+    { id: 'projects', label: dict.projects, href: '#projects' },
+    { id: 'journey', label: dict.journey, href: '#journey' },
+    { id: 'process', label: dict.process, href: '#process' },
+    { id: 'faq', label: dict.faq, href: '#faq' },
   ];
 
   const languages = [
@@ -38,189 +37,258 @@ export function Navbar({ dict, lang }: NavbarProps) {
   ];
 
   const switchLanguage = (newLang: string) => {
-    if (newLang === lang) return;
-    localStorage.setItem('portfolio-language', newLang);
-    const newPath = pathname.replace(`/${lang}`, `/${newLang}`);
-    router.push(newPath);
     setIsLangMenuOpen(false);
+    setIsMobileMenuOpen(false);
+    if (newLang === lang) return;
+    try {
+      localStorage.setItem('portfolio-language', newLang);
+    } catch {
+      // Ignore storage errors in private browsing
+    }
+    const updatedPath = pathname.startsWith(`/${lang}`)
+      ? pathname.replace(`/${lang}`, `/${newLang}`)
+      : `/${newLang}`;
+    router.push(updatedPath);
   };
 
   useEffect(() => {
-    const savedLanguage = localStorage.getItem('portfolio-language');
-    if (savedLanguage && languages.some((language) => language.code === savedLanguage) && savedLanguage !== lang) {
-      router.replace(pathname.replace(`/${lang}`, `/${savedLanguage}`));
-    }
-  }, [lang, pathname, router]);
-
-  useEffect(() => {
     const handleScroll = () => {
-      setIsScrolled(window.scrollY > 50);
-      const sections = ['hero', 'about', 'skills', 'services', 'projects', 'experience', 'technologies', 'process', 'faq', 'contact'];
-      for (const section of sections) {
-        const element = document.getElementById(section);
-        if (element) {
-          const rect = element.getBoundingClientRect();
-          if (rect.top <= 200 && rect.bottom >= 200) {
-            setActiveSection(section);
-          }
+      setIsScrolled(window.scrollY > 24);
+      const scrollPos = window.scrollY + 180;
+      for (let i = SECTION_IDS.length - 1; i >= 0; i--) {
+        const id = SECTION_IDS[i];
+        const el = document.getElementById(id);
+        if (el && el.offsetTop <= scrollPos) {
+          setActiveSection(id);
+          break;
         }
       }
     };
-    window.addEventListener('scroll', handleScroll);
+
+    handleScroll();
+    window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  useEffect(() => {
+    const handleKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setIsMobileMenuOpen(false);
+        setIsLangMenuOpen(false);
+      }
+    };
+    window.addEventListener('keydown', handleKey);
+    return () => window.removeEventListener('keydown', handleKey);
+  }, []);
+
+  useEffect(() => {
+    const handleClickOutside = (e: MouseEvent) => {
+      const target = e.target as HTMLElement;
+      if (!target.closest('[data-lang-switcher]')) {
+        setIsLangMenuOpen(false);
+      }
+    };
+    document.addEventListener('click', handleClickOutside);
+    return () => document.removeEventListener('click', handleClickOutside);
+  }, []);
+
   return (
-    <motion.nav
-      initial={{ opacity: 0, y: -20 }}
-      animate={{ opacity: 1, y: 0 }}
-      className={`fixed top-0 left-0 right-0 z-nav transition-all duration-500 ${
-        isScrolled ? 'glass' : 'bg-transparent'
+    <header
+      className={`fixed top-0 left-0 right-0 z-[100] transition-all duration-300 ${
+        isScrolled
+          ? 'bg-bg-primary/80 backdrop-blur-xl border-b border-border-subtle shadow-[0_10px_40px_-24px_rgba(0,0,0,0.9)]'
+          : 'bg-bg-primary/40 backdrop-blur-md border-b border-transparent'
       }`}
     >
-      <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-        <motion.a
+      <div className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 h-[72px] flex items-center justify-between gap-4">
+        {/* Personal Brand */}
+        <a
           href="#hero"
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 0.2 }}
-          className="text-2xl font-bold gradient-text tracking-tighter"
+          onClick={() => setActiveSection('hero')}
+          className="flex items-center gap-2.5 group shrink-0"
         >
-          PORTFOLIO<span className="text-neon">.</span>
-        </motion.a>
+          <span className="w-8 h-8 rounded-lg bg-bg-card border border-border-strong flex items-center justify-center font-display text-xs font-bold tracking-tight text-text-primary group-hover:border-accent/60 transition-colors">
+            <span className="text-text-primary">K</span>
+            <span className="text-accent-bright">Q</span>
+          </span>
+          <span className="font-display font-semibold tracking-tight text-sm sm:text-base text-text-primary">
+            {siteConfig.shortName}
+            <span className="text-accent-bright">.</span>
+          </span>
+        </a>
 
-        {/* Desktop Navigation */}
-        <div className="hidden lg:flex items-center gap-6 xl:gap-8">
-          {navItems.map((item) => (
-            <motion.a
-              key={item.href}
-              href={item.href}
-              onClick={() => setActiveSection(item.href.substring(1))}
-              className={`text-sm font-medium transition-colors duration-300 relative ${
-                activeSection === item.href.substring(1)
-                  ? 'text-neon'
-                  : 'text-slate-500 dark:text-subtle-silver hover:text-slate-900 dark:hover:text-white'
-              }`}
-              whileHover={{ scale: 1.05 }}
-              whileTap={{ scale: 0.95 }}
-            >
-              {item.label}
-              {activeSection === item.href.substring(1) && (
-                <motion.div
-                  layoutId="underline"
-                  className="absolute -bottom-1 left-0 right-0 h-0.5 bg-neon rounded-full"
-                  initial={{ scaleX: 0 }}
-                  animate={{ scaleX: 1 }}
-                  transition={{ duration: 0.3 }}
-                />
-              )}
-            </motion.a>
-          ))}
+        {/* Desktop Nav */}
+        <nav aria-label="Primary" className="hidden lg:flex items-center gap-1 p-1 rounded-full bg-white/[0.025] border border-border-subtle">
+          {navItems.map((item) => {
+            const isActive = activeSection === item.id;
+            return (
+              <a
+                key={item.id}
+                href={item.href}
+                onClick={() => setActiveSection(item.id)}
+                className={`relative px-3.5 py-1.5 rounded-full text-xs font-medium transition-colors duration-200 ${
+                  isActive ? 'text-white' : 'text-text-secondary hover:text-text-primary'
+                }`}
+              >
+                {isActive && (
+                  <motion.span
+                    layoutId="nav-active-pill"
+                    transition={{ type: 'spring', stiffness: 380, damping: 32 }}
+                    className="absolute inset-0 rounded-full bg-white/[0.08] border border-white/[0.09]"
+                  />
+                )}
+                <span className="relative z-10">{item.label}</span>
+              </a>
+            );
+          })}
+        </nav>
 
-          {/* Theme Toggle */}
-          <ThemeToggle />
-
-          {/* Language Switcher */}
-          <div className="relative">
+        {/* Right Controls */}
+        <div className="hidden lg:flex items-center gap-3 shrink-0">
+          {/* Language Dropdown */}
+          <div className="relative" data-lang-switcher>
             <button
-              onClick={() => setIsLangMenuOpen(!isLangMenuOpen)}
-              className="flex items-center gap-1 text-sm font-medium text-slate-600 dark:text-silver hover:text-slate-900 dark:hover:text-white transition-colors"
+              type="button"
+              onClick={() => setIsLangMenuOpen((v) => !v)}
+              aria-expanded={isLangMenuOpen}
+              aria-haspopup="listbox"
+              className="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-mono font-medium text-text-secondary hover:text-text-primary bg-white/[0.03] border border-border-subtle hover:border-border-strong transition-colors"
             >
-              {lang.toUpperCase()}
-              <svg className={`w-4 h-4 transition-transform ${isLangMenuOpen ? 'rotate-180' : ''}`} fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+              <svg className="w-3.5 h-3.5 text-text-muted" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.7}>
+                <circle cx="12" cy="12" r="9" />
+                <path d="M3 12h18M12 3a15 15 0 010 18M12 3a15 15 0 000 18" />
+              </svg>
+              <span>{lang.toUpperCase()}</span>
+              <svg
+                className={`w-3 h-3 transition-transform duration-200 ${isLangMenuOpen ? 'rotate-180' : ''}`}
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                strokeWidth={2}
+              >
+                <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
               </svg>
             </button>
 
             <AnimatePresence>
               {isLangMenuOpen && (
                 <motion.div
-                  initial={{ opacity: 0, y: 10 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  exit={{ opacity: 0, y: 10 }}
-                  className="absolute right-0 mt-2 py-2 w-32 glass rounded-xl shadow-glass overflow-hidden"
+                  initial={{ opacity: 0, y: 6, scale: 0.97 }}
+                  animate={{ opacity: 1, y: 0, scale: 1 }}
+                  exit={{ opacity: 0, y: 6, scale: 0.97 }}
+                  transition={{ duration: 0.16 }}
+                  role="listbox"
+                  className="absolute right-0 mt-2 w-36 rounded-xl bg-bg-card border border-border-strong shadow-2xl overflow-hidden py-1"
                 >
-                  {languages.map((l) => (
+                  {languages.map((item) => (
                     <button
-                      key={l.code}
-                      onClick={() => switchLanguage(l.code)}
-                      className={`w-full text-left px-4 py-2 text-sm transition-colors hover:bg-slate-900/5 dark:hover:bg-white/10 ${
-                        lang === l.code ? 'text-neon' : 'text-slate-600 dark:text-silver'
+                      key={item.code}
+                      type="button"
+                      role="option"
+                      aria-selected={lang === item.code}
+                      onClick={() => switchLanguage(item.code)}
+                      className={`w-full flex items-center justify-between px-3.5 py-2 text-xs transition-colors ${
+                        lang === item.code
+                          ? 'bg-accent/15 text-accent-bright font-medium'
+                          : 'text-text-secondary hover:text-text-primary hover:bg-white/[0.04]'
                       }`}
                     >
-                      {l.name}
+                      <span>{item.name}</span>
+                      <span className="font-mono text-[10px] opacity-70">{item.code.toUpperCase()}</span>
                     </button>
                   ))}
                 </motion.div>
               )}
             </AnimatePresence>
           </div>
+
+          <a href="#contact" className="btn-primary px-4 py-2 rounded-full text-xs">
+            {dict.contact}
+          </a>
         </div>
 
         {/* Mobile Controls */}
-        <div className="flex items-center gap-3 lg:hidden">
-          <ThemeToggle />
+        <div className="flex items-center gap-2 lg:hidden">
+          <div className="flex items-center rounded-full bg-white/[0.03] border border-border-subtle p-0.5">
+            {languages.map((item) => (
+              <button
+                key={item.code}
+                type="button"
+                onClick={() => switchLanguage(item.code)}
+                aria-label={item.name}
+                className={`px-2 py-1 rounded-full text-[10px] font-mono font-semibold transition-colors ${
+                  lang === item.code
+                    ? 'bg-accent/25 text-accent-bright'
+                    : 'text-text-muted hover:text-text-primary'
+                }`}
+              >
+                {item.code.toUpperCase()}
+              </button>
+            ))}
+          </div>
+
           <button
-            className="text-slate-500 dark:text-silver hover:text-slate-900 dark:hover:text-white transition-colors"
-            onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+            type="button"
+            onClick={() => setIsMobileMenuOpen((v) => !v)}
+            aria-expanded={isMobileMenuOpen}
+            aria-label={isMobileMenuOpen ? dict.close_menu : dict.open_menu}
+            className="w-9 h-9 rounded-lg bg-white/[0.04] border border-border-subtle flex items-center justify-center text-text-primary hover:border-border-strong transition-colors"
           >
-            <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={1.8}>
               {isMobileMenuOpen ? (
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+                <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
               ) : (
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
+                <path strokeLinecap="round" strokeLinejoin="round" d="M4 7h16M4 12h16M4 17h16" />
               )}
             </svg>
           </button>
         </div>
       </div>
 
-      {/* Mobile Menu */}
+      {/* Mobile Drawer */}
       <AnimatePresence>
         {isMobileMenuOpen && (
           <motion.div
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
-            className="lg:hidden glass border-t border-slate-200 dark:border-white/5 overflow-hidden"
+            transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }}
+            className="lg:hidden overflow-hidden bg-bg-secondary/95 backdrop-blur-xl border-t border-border-subtle"
           >
-            <div className="px-6 py-6 flex flex-col gap-4">
-              {navItems.map((item) => (
-                <a
-                  key={item.href}
-                  href={item.href}
-                  onClick={() => {
-                    setActiveSection(item.href.substring(1));
-                    setIsMobileMenuOpen(false);
-                  }}
-                  className={`text-base font-medium transition-colors ${
-                    activeSection === item.href.substring(1)
-                      ? 'text-neon'
-                      : 'text-slate-500 dark:text-subtle-silver hover:text-slate-900 dark:hover:text-white'
-                  }`}
-                >
-                  {item.label}
-                </a>
-              ))}
-              <div className="h-px bg-slate-200 dark:bg-white/10 my-2" />
-              <div className="flex gap-4">
-                {languages.map((l) => (
-                  <button
-                    key={l.code}
+            <nav aria-label="Mobile" className="px-5 py-5 flex flex-col gap-1">
+              {navItems.map((item) => {
+                const isActive = activeSection === item.id;
+                return (
+                  <a
+                    key={item.id}
+                    href={item.href}
                     onClick={() => {
-                      switchLanguage(l.code);
+                      setActiveSection(item.id);
                       setIsMobileMenuOpen(false);
                     }}
-                    className={`text-sm font-medium ${lang === l.code ? 'text-neon' : 'text-slate-500 dark:text-subtle-silver'}`}
+                    className={`flex items-center justify-between px-4 py-3 rounded-xl text-sm font-medium transition-colors ${
+                      isActive
+                        ? 'bg-accent/15 text-accent-bright border border-accent/25'
+                        : 'text-text-secondary hover:text-text-primary hover:bg-white/[0.04]'
+                    }`}
                   >
-                    {l.code.toUpperCase()}
-                  </button>
-                ))}
-              </div>
-            </div>
+                    <span>{item.label}</span>
+                    <span className="text-text-muted text-xs">→</span>
+                  </a>
+                );
+              })}
+
+              <a
+                href="#contact"
+                onClick={() => setIsMobileMenuOpen(false)}
+                className="btn-primary mt-3 py-3 rounded-xl text-sm w-full"
+              >
+                {dict.contact}
+              </a>
+            </nav>
           </motion.div>
         )}
       </AnimatePresence>
-    </motion.nav>
+    </header>
   );
 }

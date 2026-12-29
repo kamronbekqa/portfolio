@@ -1,16 +1,294 @@
 {
-  "navigation": { "about": "Men haqimda", "skills": "Ko'nikmalar", "services": "Xizmatlar", "projects": "Loyihalar", "experience": "Tajriba", "technologies": "Texnologiyalar", "process": "Jarayon", "testimonials": "Fikrlar", "faq": "Savol-javob", "contact": "Aloqa" },
-  "hero": { "name": "Kamronbek Qayumov", "role": "Premium Frontend Muhandisi", "cta_primary": "Ko'rish", "cta_secondary": "Bog'lanish", "profile_alt": "Profil", "project_count": "50+", "project_label": "Xalqaro loyihalar" },
-  "about": { "title": "Men haqimda", "subtitle": "Kod ortidagi hikoya", "description_main": "Men jonli tuyuladigan raqamli tajribalarni yaratishga ishtiyoqmand premium muhandisman. Dizayn va muhandislik asoslari orqali go'zal estetika hamda mustahkam arxitekturani birlashtiraman.", "description_detail": "Mening ixtisosligim — ulkan g'oyalarni kengaytiriladigan, yuqori unumli va hissiy jihatdan ta'sirchan veb-ilovalarga aylantirish. Startaplar, o'sayotgan kompaniyalar va korxonalar bilan ishlab, mukofotlarga sazovor bo'ladigan va foydalanuvchilarni xursand qiladigan mahsulotlarni yaratganman.", "features": { "performance": { "title": "Avvalo unumdorlik", "description": "Juda tez yuklanish va silliq 60fps animatsiyalar." }, "pixel_perfect": { "title": "Pikselgacha mukammal", "description": "Har bir komponent va joylashuvdagi tafsilotlarga alohida e'tibor." }, "global_scale": { "title": "Global miqyos", "description": "Butun dunyo auditoriyasi uchun tayyor ko'p tilli ilovalar yaratish." } } },
-  "skills": { "title": "Texnik mukammallik", "subtitle": "Asosiy ko'nikmalar", "skill_groups": [ { "title": "Frontend", "skills": [{"name":"React & Next.js","level":95},{"name":"TypeScript","level":90},{"name":"Tailwind CSS","level":95},{"name":"Framer Motion","level":88}] }, { "title": "Backend", "skills": [{"name":"Node.js","level":85},{"name":"PostgreSQL","level":80},{"name":"REST & GraphQL","level":85}] }, { "title": "Dizayn va vositalar", "skills": [{"name":"Figma UI/UX","level":90},{"name":"Git Workflow","level":90},{"name":"Veb animatsiyalar","level":92}] } ] },
-  "services": { "title": "Xizmatlar", "subtitle": "Nimalarni taklif qilaman", "frontend": { "title": "Frontend dasturlash", "description": "Juda tez, moslashuvchan va chiroyli veb-interfeyslar yaratish." }, "animations": { "title": "Ilg'or animatsiyalar", "description": "Chuqur taassurot beruvchi kinematografik harakat va parallaks effektlarini qo'shish." }, "architecture": { "title": "Veb arxitektura", "description": "Next.js yordamida kengaytiriladigan, SEO uchun optimallashgan asoslar yaratish." } },
-  "projects": { "title": "Tanlangan loyihalar", "subtitle": "Portfolio namunalari", "view_project": "Jonli ko'rinish", "view_github": "GitHub", "categories": [{"id":"all","label":"Barchasi"},{"id":"web","label":"Veb dasturlash"},{"id":"ai","label":"Sun'iy intellekt"},{"id":"ecommerce","label":"E-Commerce"},{"id":"fintech","label":"Fintech"}], "items": [{"title":"Fintech boshqaruv paneli","description":"Real vaqt savdo ma'lumotlari va tahlillarga ega keng qamrovli moliyaviy boshqaruv paneli."},{"title":"E-Commerce tajribasi","description":"To'lovlar to'liq integratsiyalangan immersiv 3D e-commerce platformasi."},{"title":"AI ish jarayoni platformasi","description":"Marketing ish jarayonlarini avtomatlashtirish uchun AI’dan foydalanuvchi SaaS platformasi."},{"title":"Ko'chmas mulk portali","description":"Xarita integratsiyasi va virtual turlarga ega premium ko'chmas mulk platformasi."}] },
-  "experience": { "title": "Karyera yo'li", "subtitle": "Tajriba va o'sish", "items": [{"year":"2024 - Hozir", "title":"Katta frontend muhandisi", "company":"Global Tech Corp", "description":"Millionlab foydalanuvchilarga xizmat qiluvchi premium veb-ilovalar arxitekturasi va dasturlanishiga rahbarlik qilish."},{"year":"2022 - 2024", "title":"Full-stack dasturchi", "company":"Digital Agency X", "description":"Fortune 500 mijozlari uchun yuqori darajadagi, animatsiyali va immersiv portfolio saytlar yaratish."},{"year":"2020 - 2022", "title":"UI/UX va frontend dasturchi", "company":"Creative Studio", "description":"Framer Motion animatsiyalari hamda pikselgacha mukammal moslashuvchan dizaynlarga ixtisoslashish."}] },
-  "technologies": { "title": "Texnologiyalar", "subtitle": "Sehr ortidagi vositalar", "items": ["React","Next.js","TypeScript","Tailwind CSS","Framer Motion","Node.js","PostgreSQL","GraphQL","Prisma","Docker","AWS","Vercel","Figma","Jest","Cypress"] },
-  "process": { "title": "Mening jarayonim", "subtitle": "Mukammallikka qanday erishamiz", "steps": [{"number":"01","title":"Kashfiyot va rejalash", "description":"Talablar, maqsadlar va arxitekturani tushunish."},{"number":"02","title":"Dizayn va UI/UX", "description":"Premium vizuallar va intuitiv foydalanuvchi tajribasini yaratish."},{"number":"03","title":"Dasturlash va harakat", "description":"Kinematografik animatsiyalar bilan mustahkam kod yozish."},{"number":"04","title":"Ishga tushirish va optimallashtirish", "description":"Joylashtirish, sinovdan o'tkazish va unumdorlikni sozlash."}] },
-  "testimonials": { "title": "Odamlar nima", "title_highlight": "deydi", "subtitle": "Faqat mening so'zimga ishonmang. Mijozlar va hamkasblar fikrini o'qing.", "items": [{"author":"Sarah Chen","role":"Mahsulot menejeri, Tech Startup","content":"Tafsilotlarga favqulodda e'tibor va texnik tajriba. Kutganimizdan ham yuqori mahsulot yetkazib berdi."},{"author":"Michael Rodriguez","role":"Asoschi, Digital Agency","content":"Men ishlagan eng yaxshi dasturchi. Ajoyib dizayn didini kuchli muhandislik bilan birlashtiradi. Juda tavsiya qilaman."},{"author":"Emma Wilson","role":"CTO, SaaS kompaniya","content":"Mukammallikka ishtiyoqi baland, ajoyib muammo yechuvchi. Muhandislik madaniyatimizga sezilarli ta'sir ko'rsatdi."},{"author":"James Park","role":"Dizayn direktori, Creative Studio","content":"Dizayn hamda muhandislikni birdek tushunadigan noyob iste'dod. Har bir manfaatdor tomonni hayratda qoldirgan ishni bajardi."}] },
-  "faq": { "title": "Savol-javob", "subtitle": "Ko'p so'raladigan savollar", "items": [{"question":"Odatdagi bajarish muddati qancha?", "answer":"Loyiha hajmiga qarab, odatiy premium portfolio 2–4 hafta oladi. Murakkab veb-ilovalar 1–3 oy davom etishi mumkin."},{"question":"Doimiy qo'llab-quvvatlashni taklif qilasizmi?", "answer":"Ha, yangilanishlar, unumdorlik monitoringi va doimiy takomillashtirishlar uchun oylik xizmatlarni taklif qilaman."},{"question":"Qaysi texnologiyalardan foydalanasiz?", "answer":"Asosiy texnologiyalarim Next.js, React, TypeScript, Tailwind CSS va Framer Motion. Vositalarni loyiha ehtiyojiga qarab tanlayman."},{"question":"Xalqaro mijozlar bilan ishlaysizmi?", "answer":"Albatta. Dunyo bo'ylab mijozlar bilan ishlash tajribam bor va vaqt zonalari o'rtasida qulay muloqotni ta'minlayman."}] },
-  "contact": { "title": "Ajoyib narsa yarataylik", "subtitle": "Keyingi premium raqamli tajribangizni yaratishga tayyormisiz?", "name": "Ism", "name_placeholder": "John Doe", "email": "Email", "email_placeholder": "john@example.com", "message": "Xabar", "message_placeholder": "Loyihangiz haqida aytib bering...", "send": "Xabar yuborish" },
-  "footer": { "tagline": "Ajoyib raqamli tajribalarni loyihalash va yaratish.", "rights": "Barcha huquqlar himoyalangan.", "built_with": "Next.js va Framer Motion yordamida yaratilgan" }
-
+  "navigation": {
+    "about": "Men haqimda",
+    "skills": "Ko'nikmalar",
+    "projects": "Loyihalar",
+    "journey": "Yo'lim",
+    "technologies": "Stek",
+    "process": "Jarayon",
+    "faq": "FAQ",
+    "contact": "Aloqa",
+    "open_menu": "Menyuni ochish",
+    "close_menu": "Menyuni yopish"
+  },
+  "hero": {
+    "badge": "Full-Stack va Frontend Dasturchi",
+    "greeting": "Salom, men",
+    "name_first": "Kamronbek",
+    "name_last": "Qayumov",
+    "summary": "React, Next.js, TypeScript, Node.js va Python / Django yordamida toza, moslashuvchan veb-ilovalar hamda full-stack platformalar yarataman.",
+    "cta_primary": "Loyihalarni ko'rish",
+    "cta_secondary": "Bog'lanish",
+    "github_label": "GitHub profil",
+    "scroll_hint": "Pastga suring",
+    "code_title": "kamronbek.config.ts",
+    "stat_repos_value": "64",
+    "stat_repos_label": "Ochiq GitHub repozitoriy",
+    "stat_langs_value": "UZ · EN · RU",
+    "stat_langs_label": "Ko'p tilli portfolio",
+    "focus_label": "Asosiy yo'nalish",
+    "focus_value": "Full-Stack veb-ilovalar"
+  },
+  "about": {
+    "eyebrow": "01 / Men haqimda",
+    "title": "Toza kod va o'ylangan interfeyslarga e'tibor",
+    "subtitle": "Moslashuvchan React frontenddan tortib tuzilmaviy Django va Node.js backendgacha — amaliy raqamli mahsulotlar yarataman.",
+    "narrative_title": "Men kimman",
+    "narrative_body": "Men Kamronbek Qayumov — zamonaviy, tez va qo'llab-quvvatlashga qulay veb-ilovalar yaratishga e'tibor qaratgan dasturchiman. Nafis foydalanuvchi interfeysi bilan ishonchli backend mantiqi, ma'lumotlar bazasi va API arxitekturasini birlashtirishni yoqtiraman.",
+    "narrative_footer": "Haqiqiy loyihalar qurish va kodni GitHub’da ochiq ulashish orqali doimiy o'sib boraman.",
+    "pillars_title": "Muhandislik tamoyillari",
+    "pillars": [
+      {
+        "title": "Unumdorlik va aniqlik",
+        "description": "Ortiqcha yuklamalarsiz toza komponent tuzilmasi, tez yuklanish va silliq interaktivlik."
+      },
+      {
+        "title": "Full-Stack yondashuv",
+        "description": "Ikkala tomonni tushunish — UI holatlari, REST API, ma'lumotlar modellari va deploy."
+      },
+      {
+        "title": "Tafsilotlarga e'tibor",
+        "description": "Muvozanatli tipografiya, qorong'i rejim kontrasti, qulaylik va moslashuvchan joylashuv."
+      }
+    ],
+    "goals_title": "Rivojlanish maqsadlari",
+    "goals": [
+      "Toza arxitekturaga ega kengaytiriladigan full-stack platformalar yaratish",
+      "TypeScript, Next.js va PostgreSQL bo'yicha bilimlarni chuqurlashtirish",
+      "Barcha qurilmalarda qulay va sifatli foydalanuvchi tajribasini taqdim etish"
+    ],
+    "interests_title": "Texnik qiziqishlar",
+    "interests": [
+      "Zamonaviy React & Next.js",
+      "REST API loyihalash",
+      "Ma'lumotlar bazasi",
+      "Animatsiya va UI tizimlar",
+      "Veb deploy"
+    ],
+    "github_card_title": "Ochiq kod va loyihalar",
+    "github_card_body": "Barcha repozitoriylar, tajribalar va full-stack loyihalar bilan GitHub sahifamda tanishing.",
+    "github_card_cta": "GitHub’ga o'tish"
+  },
+  "skills": {
+    "eyebrow": "02 / Imkoniyatlar",
+    "title": "Yo'nalishlar bo'yicha ko'nikmalar",
+    "subtitle": "Frontend va full-stack repozitoriylarimda haqiqatda ishlatiladigan texnologiyalar — taxminiy foizlarsiz.",
+    "categories": [
+      {
+        "id": "frontend",
+        "title": "Frontend dasturlash",
+        "description": "Zamonaviy komponentli interfeyslar, holat boshqaruvi va moslashuvchan joylashuv.",
+        "items": ["React", "Next.js", "TypeScript", "JavaScript", "Vite", "Tailwind CSS", "HTML5", "CSS3", "Framer Motion"]
+      },
+      {
+        "id": "backend",
+        "title": "Backend dasturlash",
+        "description": "Tuzilmaviy server mantiqi, API nuqtalari, autentifikatsiya va ko'p modulli backendlar.",
+        "items": ["Node.js", "Express.js", "Python", "Django", "Django REST", "REST APIs", "JWT Auth"]
+      },
+      {
+        "id": "databases",
+        "title": "Ma'lumotlar bazasi",
+        "description": "Veb-ilovalar va platformalar uchun relyatsion va hujjatli ma'lumot modellari.",
+        "items": ["PostgreSQL", "Prisma ORM", "MongoDB", "SQLite"]
+      },
+      {
+        "id": "tools",
+        "title": "Vositalar va ish jarayoni",
+        "description": "Versiya nazorati, deploy, linting va kundalik dasturlash vositalari.",
+        "items": ["Git", "GitHub", "Vercel", "Netlify", "Render", "ESLint", "npm"]
+      },
+      {
+        "id": "uiux",
+        "title": "UI/UX",
+        "description": "Mahsulot tuzilmasini tushunarli, izchil va qulay interfeyslarga aylantirish.",
+        "items": ["Responsive Design", "Design Systems", "Motion Design", "Accessibility", "Figma"]
+      }
+    ]
+  },
+  "projects": {
+    "eyebrow": "03 / Tanlangan ishlar",
+    "title": "GitHub’dagi real loyihalar",
+    "subtitle": "Tekshirilgan texnologiya stekiga ega haqiqiy repozitoriylar. Prevyular har bir loyiha mavzusiga mos stilizatsiya qilingan maketlardir.",
+    "featured_badge": "Asosiy loyiha",
+    "preview_label": "Interfeys maketi",
+    "view_demo": "Jonli ko'rish",
+    "view_github": "Manba kodi",
+    "categories": [
+      { "id": "all", "label": "Barchasi" },
+      { "id": "fullstack", "label": "Full-Stack" },
+      { "id": "frontend", "label": "Frontend" },
+      { "id": "django", "label": "Python / Django" }
+    ],
+    "items": [
+      {
+        "id": "voltmaxhub",
+        "title": "VoltMaxHub",
+        "subtitle": "Powerbank ijara platformasi",
+        "description": "React 19, Vite, Node.js, Prisma va PostgreSQL asosida yaratilgan foydalanuvchi kabineti, verifikatsiya, buyurtmalar va ko'p tilli qo'llab-quvvatlashga ega full-stack platforma."
+      },
+      {
+        "id": "pitsamaster",
+        "title": "PitsaMaster",
+        "subtitle": "Buyurtma veb-ilovasi",
+        "description": "Moslashuvchan React/Vite frontend hamda Django REST API backend, sahifa navigatsiyasi va interaktiv slayderlarni birlashtirgan pitsa buyurtma ilovasi."
+      },
+      {
+        "id": "coastal-dacha",
+        "title": "Coastal Luxury Dacha",
+        "subtitle": "Band qilish platformasi",
+        "description": "React, Framer Motion, React Three Fiber, Django REST / Node.js va MongoDB texnologiyalarini jamlagan dacha hamda mehmonxona band qilish tizimi."
+      },
+      {
+        "id": "online-course",
+        "title": "Online Course Platform",
+        "subtitle": "Ko'p modulli Django tizimi",
+        "description": "Kurslar, foydalanuvchilar, arizalar, to'lovlar va maxsus admin panelga ega HTMX hamda Tailwind CSS bilan qurilgan Django ta'lim platformasi."
+      },
+      {
+        "id": "portfolio",
+        "title": "Shaxsiy Portfolio",
+        "subtitle": "Next.js 15 qorong'i dizayn",
+        "description": "Next.js App Router, TypeScript, Tailwind CSS va Framer Motion asosida maxsus qorong'i dizayn tizimi bilan qayta yaratilgan ko'p tilli (UZ, EN, RU) portfolio."
+      },
+      {
+        "id": "music-player",
+        "title": "Web Music Player",
+        "subtitle": "Vanilla JS audio ilova",
+        "description": "Sof JavaScript, HTML5 va CSS3 yordamida yaratilgan trek tanlash, ijro/pauza va ovoz boshqaruviga ega yengil brauzer audio pleyeri."
+      }
+    ]
+  },
+  "journey": {
+    "eyebrow": "04 / Yo'lim",
+    "title": "O'rganish va rivojlanish yo'li",
+    "subtitle": "Real loyihalar va ochiq repozitoriylar orqali dasturlash bo'yicha bosib o'tilgan bosqichlar.",
+    "items": [
+      {
+        "period": "2026 · Q3–Q4",
+        "tag": "Full-Stack arxitektura",
+        "title": "To'liq platformalar va dizayn tizimlari",
+        "description": "PostgreSQL, Prisma ORM va Node.js asosidagi VoltMaxHub platformasi hamda Next.js 15 va TypeScript’da ko'p tilli qorong'i portfolioni ishlab chiqish."
+      },
+      {
+        "period": "2026 · Q1–Q2",
+        "tag": "Django va API",
+        "title": "Backend tizimlar va frontend integratsiyasi",
+        "description": "PitsaMaster, Online Course Platform va band qilish ilovalari uchun React frontend bilan bog'langan Django va Django REST Framework backendlarini qurish."
+      },
+      {
+        "period": "2025",
+        "tag": "Frontend asoslari",
+        "title": "JavaScript, React va interaktiv UI",
+        "description": "HTML, CSS, JavaScript DOM interaktivligi, Music Player kabi kichik veb-ilovalar va React/Vite komponentli arxitekturasiga o'tish."
+      }
+    ]
+  },
+  "technologies": {
+    "eyebrow": "05 / Ekotizim",
+    "title": "Asosiy texnologiyalar ekotizimi",
+    "subtitle": "Eng ko'p foydalaniladigan vositalar qatlamlar bo'yicha tartiblangan.",
+    "groups": [
+      {
+        "title": "Dasturlash tillari",
+        "items": ["TypeScript", "JavaScript", "Python", "HTML5", "CSS3"]
+      },
+      {
+        "title": "Freymvork va UI",
+        "items": ["React", "Next.js", "Vite", "Tailwind CSS", "Framer Motion", "Django", "Express.js"]
+      },
+      {
+        "title": "Ma'lumot va Hosting",
+        "items": ["PostgreSQL", "Prisma ORM", "MongoDB", "SQLite", "Git", "Vercel", "Netlify"]
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "06 / Ish jarayoni",
+    "title": "Loyiha ustida ishlash tartibi",
+    "subtitle": "G'oyadan tayyor deploy qilingan ilovagacha to'rt aniq bosqich.",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Tahlil va rejalash",
+        "description": "Talablarni aniqlashtirish, foydalanuvchi oqimi, ma'lumotlar tuzilmasi va mos texnologiya stekini tanlash."
+      },
+      {
+        "number": "02",
+        "title": "UI/UX va dizayn",
+        "description": "Vizual ierarxiya, moslashuvchan grid, tipografiya, qorong'i rejim kontrasti va qayta ishlatiluvchi komponentlar."
+      },
+      {
+        "number": "03",
+        "title": "Dasturlash",
+        "description": "Toza modulli frontend va backend kod yozish, API va bazalarni ulash hamda maqsadli animatsiyalar qo'shish."
+      },
+      {
+        "number": "04",
+        "title": "Sinov va deploy",
+        "description": "Turli ekranlarda moslashuvchanlikni tekshirish, xatoliklarni bartaraf etish, optimallashtirish va joylashtirish."
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "07 / FAQ",
+    "title": "Ko'p so'raladigan savollar",
+    "subtitle": "Texnologiya steki, ish jarayoni va hamkorlik haqida qisqa javoblar.",
+    "cta_note": "Boshqa savolingiz bormi?",
+    "cta_link": "Xabar yuboring",
+    "items": [
+      {
+        "question": "Asosan qaysi texnologiyalar bilan ishlaysiz?",
+        "answer": "Frontendda asosan React, Next.js, TypeScript, Vite, Tailwind CSS va Framer Motion. Backendda Node.js/Express va Python/Django (Django REST Framework), ma'lumotlar bazasi sifatida PostgreSQL, Prisma ORM, MongoDB yoki SQLite."
+      },
+      {
+        "question": "Loyihaning ham frontend, ham backend qismini qila olasizmi?",
+        "answer": "Ha. Bir nechta repozitoriylarimda React/Vite yoki Next.js frontendi Django REST yoki Node.js backendi, autentifikatsiya va ma'lumotlar bazasi bilan birlashtirilgan."
+      },
+      {
+        "question": "Qaysi tillarda muloqot va ko'p tilli saytlar mavjud?",
+        "answer": "Portfolio o'zbek, ingliz va rus tillarini qo'llab-quvvatlaydi. Shu tillarda muloqot qilish va ko'p tilli veb-ilovalar yaratish mumkin."
+      },
+      {
+        "question": "Kodlaringizni qayerda ko'rish mumkin?",
+        "answer": "Ko'rsatilgan barcha loyihalar bevosita github.com/kamronbekqa profilidagi ochiq repozitoriylarga ulangan — tuzilma va kodni erkin ko'rib chiqishingiz mumkin."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "08 / Aloqa",
+    "title": "Birgalikda yangi loyiha yarataylik",
+    "subtitle": "Hamkorlik, veb-loyiha muhokamasi yoki fikr bildirish uchun formadan yoki quyidagi tasdiqlangan havolalardan foydalaning.",
+    "channels_title": "To'g'ridan-to'g'ri havolalar",
+    "github_label": "GitHub",
+    "portfolio_label": "Jonli sayt",
+    "availability_label": "Holat",
+    "availability_value": "Qiziqarli veb-loyihalar va hamkorlikka ochiq",
+    "copy": "Nusxalash",
+    "copied": "Nusxalandi",
+    "form_name": "Ism",
+    "form_name_placeholder": "Ismingiz",
+    "form_email": "Email",
+    "form_email_placeholder": "siz@domain.com",
+    "form_message": "Xabar",
+    "form_message_placeholder": "Loyihangiz yoki g'oyangiz haqida yozing...",
+    "form_submit": "Xabar yuborish",
+    "form_sending": "Yuborilmoqda...",
+    "err_name": "Iltimos, ismingizni kiriting.",
+    "err_email": "Iltimos, to'g'ri email manzilini kiriting.",
+    "err_message": "Iltimos, kamida 10 ta belgi yozing.",
+    "status_success": "Xabaringiz muvaffaqiyatli yuborildi. Murojaatingiz uchun rahmat!",
+    "status_unconfigured": "Forma hali backendga ulanmagan (NEXT_PUBLIC_FORM_API_URL yoki CONTACT_WEBHOOK_URL sozlang). Xabar yuborilmadi — uni quyidan nusxalab olishingiz yoki GitHub orqali bog'lanishingiz mumkin.",
+    "status_error": "Hozir xabar yuborib bo'lmadi. Keyinroq urinib ko'ring yoki GitHub orqali bog'laning.",
+    "copy_message": "Xabarni nusxalash",
+    "message_copied": "Xabar nusxalandi"
+  },
+  "footer": {
+    "tagline": "Zamonaviy qorong'i dizaynli veb-tajribalar va full-stack ilovalar yaratish.",
+    "nav_title": "Navigatsiya",
+    "social_title": "Havolalar",
+    "rights": "Barcha huquqlar himoyalangan.",
+    "built_with": "Next.js, TypeScript va Framer Motion yordamida yaratilgan",
+    "back_to_top": "Yuqoriga"
+  }
 }

@@ -1,50 +1,19 @@
 export const siteConfig = {
-  name: 'Premium Portfolio',
-  title: 'Portfolio | Premium Developer',
-  description: 'Ultra-premium developer portfolio website showcasing elite design and engineering.',
-  author: 'Your Name',
-  email: 'hello@example.com',
-  location: 'San Francisco, CA',
-  
-  // Social links
+  name: 'Kamronbek Qayumov',
+  shortName: 'Kamronbek',
+  monogram: 'KQ',
+  title: 'Kamronbek Qayumov — Full-Stack & Frontend Developer',
+  description:
+    'Developer portfolio of Kamronbek Qayumov showcasing full-stack web applications, modern React & Next.js interfaces, and Python/Django & Node.js engineering.',
+  url: 'https://portfoliobekdev.netlify.app',
+  githubHandle: 'kamronbekqa',
   social: {
-    twitter: 'https://twitter.com',
-    linkedin: 'https://linkedin.com',
-    github: 'https://github.com',
+    github: 'https://github.com/kamronbekqa',
+    portfolio: 'https://portfoliobekdev.netlify.app',
   },
-
-  // Hero section
-  hero: {
-    headline: 'Crafting Digital Experiences That Matter',
-    subheadline: 'Full-stack developer and design enthusiast creating premium web experiences.',
-  },
-
-  // Navigation items
-  navigation: [
-    { label: 'Home', href: '#home' },
-    { label: 'About', href: '#about' },
-    { label: 'Skills', href: '#skills' },
-    { label: 'Projects', href: '#projects' },
-    { label: 'Experience', href: '#experience' },
-    { label: 'Testimonials', href: '#testimonials' },
-    { label: 'Contact', href: '#contact' },
-  ],
-
-  // Colors
-  colors: {
-    primary: '#00ff88',
-    primaryBlue: '#00d4ff',
-    primaryPurple: '#a855f7',
-    black: '#000000',
-    graphite: '#1a1a1a',
-    silver: '#e8e8e8',
-  },
-
-  // Animations
-  animations: {
-    duration: 0.6,
-    stagger: 0.1,
-  },
+  // Verified public GitHub repo count as of repository audit
+  publicReposCount: '64',
+  supportedLocales: ['uz', 'en', 'ru'] as const,
 };
 
 export type SiteConfig = typeof siteConfig;

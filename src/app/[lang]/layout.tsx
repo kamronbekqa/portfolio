@@ -1,41 +1,93 @@
 import type { Metadata, Viewport } from 'next';
+import { Inter, Space_Grotesk, JetBrains_Mono } from 'next/font/google';
+import { MotionConfig } from 'framer-motion';
 import '../globals.css';
-import { ThemeProvider } from '@/components/ThemeProvider';
+import { siteConfig } from '@/config/site';
 
-export const metadata: Metadata = {
-  title: 'Portfolio | Premium Developer',
-  description: 'Ultra-premium developer portfolio website showcasing elite design and engineering.',
-  keywords: ['developer', 'portfolio', 'design', 'engineering', 'frontend'],
-  authors: [{ name: 'Portfolio Owner' }],
-  openGraph: {
-    type: 'website',
-    url: 'https://portfolio.example.com',
-    title: 'Premium Developer Portfolio',
-    description: 'Showcase of exceptional design and engineering excellence.',
-    images: [{ url: '/og-image.png' }],
-  },
-};
+const inter = Inter({
+  subsets: ['latin', 'cyrillic'],
+  variable: '--font-inter',
+  display: 'swap',
+});
+
+const spaceGrotesk = Space_Grotesk({
+  subsets: ['latin'],
+  variable: '--font-space-grotesk',
+  display: 'swap',
+});
+
+const jetbrainsMono = JetBrains_Mono({
+  subsets: ['latin', 'cyrillic'],
+  variable: '--font-jetbrains-mono',
+  display: 'swap',
+});
 
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
+  themeColor: '#08090D',
 };
 
-// Inline script to prevent FOUC (flash of unstyled content) on theme
-const themeScript = `
-  (function() {
-    try {
-      var t = localStorage.getItem('portfolio-theme');
-      if (t === 'light') {
-        document.documentElement.classList.remove('dark');
-      } else {
-        document.documentElement.classList.add('dark');
-      }
-    } catch(e) {
-      document.documentElement.classList.add('dark');
-    }
-  })();
-`;
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ lang: string }>;
+}): Promise<Metadata> {
+  const { lang } = await params;
+
+  const titles: Record<string, string> = {
+    uz: 'Kamronbek Qayumov — Full-Stack & Frontend Dasturchi',
+    en: 'Kamronbek Qayumov — Full-Stack & Frontend Developer',
+    ru: 'Kamronbek Qayumov — Full-Stack & Frontend Разработчик',
+  };
+
+  const descriptions: Record<string, string> = {
+    uz: 'Kamronbek Qayumovning shaxsiy portfoliosi: React, Next.js, TypeScript, Node.js va Python/Django asosidagi zamonaviy veb-ilovalar.',
+    en: siteConfig.description,
+    ru: 'Портфолио Камронбека Каюмова: современные веб-приложения на React, Next.js, TypeScript, Node.js и Python/Django.',
+  };
+
+  const resolvedTitle = titles[lang] || titles.en;
+  const resolvedDescription = descriptions[lang] || descriptions.en;
+
+  return {
+    title: resolvedTitle,
+    description: resolvedDescription,
+    metadataBase: new URL(siteConfig.url),
+    alternates: {
+      canonical: `/${lang}`,
+      languages: {
+        uz: '/uz',
+        en: '/en',
+        ru: '/ru',
+      },
+    },
+    keywords: [
+      'Kamronbek Qayumov',
+      'Full-Stack Developer',
+      'Frontend Developer',
+      'React',
+      'Next.js',
+      'TypeScript',
+      'Node.js',
+      'Django',
+      'Portfolio',
+    ],
+    authors: [{ name: siteConfig.name, url: siteConfig.social.github }],
+    openGraph: {
+      type: 'website',
+      url: `${siteConfig.url}/${lang}`,
+      title: resolvedTitle,
+      description: resolvedDescription,
+      siteName: siteConfig.name,
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: resolvedTitle,
+      description: resolvedDescription,
+    },
+  };
+}
 
 export default async function RootLayout({
   children,
@@ -47,20 +99,12 @@ export default async function RootLayout({
   const { lang } = await params;
 
   return (
-    <html lang={lang} className="dark" suppressHydrationWarning>
-      <head>
-        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap"
-          rel="stylesheet"
-        />
-      </head>
-      <body className="bg-slate-50 text-slate-800 dark:bg-[#0a0c1a] dark:text-zinc-100 transition-colors duration-500">
-        <ThemeProvider>
-          {children}
-        </ThemeProvider>
+    <html
+      lang={lang}
+      className={`dark ${inter.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable}`}
+    >
+      <body className="bg-bg-primary text-text-primary antialiased selection:bg-accent/30 selection:text-white">
+        <MotionConfig reducedMotion="user">{children}</MotionConfig>
       </body>
     </html>
   );

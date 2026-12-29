@@ -2,84 +2,131 @@
 
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { useInView } from 'react-intersection-observer';
+
+interface FAQItem {
+  question: string;
+  answer: string;
+}
 
 interface FAQProps {
-  dict: Record<string, any>;
+  dict: {
+    eyebrow: string;
+    title: string;
+    subtitle: string;
+    cta_note: string;
+    cta_link: string;
+    items: FAQItem[];
+  };
 }
 
 export function FAQ({ dict }: FAQProps) {
-  const { ref, inView } = useInView({ threshold: 0.1, triggerOnce: true });
-  const [activeIndex, setActiveIndex] = useState<number | null>(null);
-
-  const faqs = dict.items;
+  const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <section id="faq" className="relative py-32 px-6 overflow-hidden">
-      <div className="absolute inset-0 -z-10">
-        <div className="absolute top-1/2 left-1/4 w-96 h-96 bg-neon-blue/10 rounded-full mix-blend-screen filter blur-3xl opacity-30" />
-      </div>
-
-      <motion.div
-        ref={ref}
-        initial={{ opacity: 0, y: 30 }}
-        animate={inView ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
-        transition={{ duration: 0.8 }}
-        className="max-w-3xl mx-auto"
-      >
-        <div className="text-center mb-16">
-          <span className="text-neon-blue text-sm font-semibold uppercase tracking-widest mb-4 block">
-            {dict.subtitle}
-          </span>
-          <h2 className="text-4xl md:text-5xl font-black text-white">
+    <section
+      id="faq"
+      className="relative py-24 sm:py-28 lg:py-32 px-5 sm:px-6 lg:px-8 bg-bg-secondary border-y border-border-subtle overflow-hidden"
+    >
+      <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+        {/* Left — Editorial Heading */}
+        <motion.div
+          initial={{ opacity: 0, y: 18 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.25 }}
+          transition={{ duration: 0.55 }}
+          className="lg:col-span-4 lg:sticky lg:top-28"
+        >
+          <span className="section-eyebrow block mb-3">{dict.eyebrow}</span>
+          <h2 className="section-heading text-3xl sm:text-4xl font-bold mb-4">
             {dict.title}
           </h2>
-        </div>
-
-        <div className="space-y-4">
-          {faqs.map((faq: { question: string; answer: string }, index: number) => (
-            <motion.div
-              key={index}
-              initial={{ opacity: 0, y: 10 }}
-              animate={inView ? { opacity: 1, y: 0 } : { opacity: 0, y: 10 }}
-              transition={{ delay: index * 0.1 }}
-              className="glass rounded-xl overflow-hidden border border-white/5"
+          <p className="text-sm sm:text-base text-text-secondary leading-relaxed mb-7">
+            {dict.subtitle}
+          </p>
+          <div className="pt-5 border-t border-border-subtle text-sm">
+            <span className="text-text-muted block mb-1">{dict.cta_note}</span>
+            <a
+              href="#contact"
+              className="inline-flex items-center gap-1.5 text-accent-bright font-medium hover:text-white transition-colors"
             >
-              <button
-                onClick={() => setActiveIndex(activeIndex === index ? null : index)}
-                className="w-full text-left px-8 py-6 flex items-center justify-between focus:outline-none"
+              <span>{dict.cta_link}</span>
+              <span>→</span>
+            </a>
+          </div>
+        </motion.div>
+
+        {/* Right — Accessible Accordion */}
+        <div className="lg:col-span-8 space-y-3">
+          {dict.items.map((item, idx) => {
+            const isOpen = openIndex === idx;
+            const panelId = `faq-panel-${idx}`;
+            const buttonId = `faq-button-${idx}`;
+
+            return (
+              <motion.div
+                key={item.question}
+                initial={{ opacity: 0, y: 14 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.2 }}
+                transition={{ duration: 0.45, delay: idx * 0.05 }}
+                className={`rounded-2xl border transition-colors duration-250 overflow-hidden ${
+                  isOpen
+                    ? 'bg-bg-card border-border-accent'
+                    : 'bg-bg-card/60 border-border-subtle hover:border-border-strong'
+                }`}
               >
-                <span className={`font-semibold text-lg transition-colors ${activeIndex === index ? 'text-neon-blue' : 'text-white'}`}>
-                  {faq.question}
-                </span>
-                <motion.span
-                  animate={{ rotate: activeIndex === index ? 180 : 0 }}
-                  className="text-silver"
+                <button
+                  id={buttonId}
+                  type="button"
+                  aria-expanded={isOpen}
+                  aria-controls={panelId}
+                  onClick={() => setOpenIndex(isOpen ? null : idx)}
+                  className="w-full text-left px-6 py-5 flex items-center justify-between gap-4"
                 >
-                  <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
-                  </svg>
-                </motion.span>
-              </button>
-              
-              <AnimatePresence>
-                {activeIndex === index && (
-                  <motion.div
-                    initial={{ height: 0, opacity: 0 }}
-                    animate={{ height: 'auto', opacity: 1 }}
-                    exit={{ height: 0, opacity: 0 }}
-                    transition={{ duration: 0.3 }}
+                  <span
+                    className={`font-display text-base sm:text-lg font-semibold tracking-tight transition-colors ${
+                      isOpen ? 'text-white' : 'text-text-primary'
+                    }`}
                   >
-                    <div className="px-8 pb-6 text-silver/80 leading-relaxed border-t border-white/5 pt-4">
-                      {faq.answer}
-                    </div>
-                  </motion.div>
-                )}
-              </AnimatePresence>
-            </motion.div>
-          ))}
+                    {item.question}
+                  </span>
+                  <span
+                    aria-hidden="true"
+                    className={`w-8 h-8 rounded-full border flex items-center justify-center shrink-0 transition-all duration-300 ${
+                      isOpen
+                        ? 'bg-accent/15 border-accent/40 text-accent-bright rotate-45'
+                        : 'bg-white/[0.03] border-border-subtle text-text-secondary'
+                    }`}
+                  >
+                    <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                      <path strokeLinecap="round" strokeLinejoin="round" d="M12 5v14M5 12h14" />
+                    </svg>
+                  </span>
+                </button>
+
+                <AnimatePresence initial={false}>
+                  {isOpen && (
+                    <motion.div
+                      id={panelId}
+                      role="region"
+                      aria-labelledby={buttonId}
+                      initial={{ height: 0, opacity: 0 }}
+                      animate={{ height: 'auto', opacity: 1 }}
+                      exit={{ height: 0, opacity: 0 }}
+                      transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
+                      className="overflow-hidden"
+                    >
+                      <div className="px-6 pb-6 pt-1 text-sm sm:text-[15px] text-text-secondary leading-relaxed border-t border-border-subtle">
+                        <div className="pt-4">{item.answer}</div>
+                      </div>
+                    </motion.div>
+                  )}
+                </AnimatePresence>
+              </motion.div>
+            );
+          })}
         </div>
-      </motion.div>
+      </div>
     </section>
   );
 }

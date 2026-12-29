@@ -1,94 +1,116 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { useInView } from 'react-intersection-observer';
+import { TechIcon } from './TechIcon';
+
+interface SkillCategory {
+  id: string;
+  title: string;
+  description: string;
+  items: string[];
+}
 
 interface SkillsProps {
-  dict: Record<string, any>;
+  dict: {
+    eyebrow: string;
+    title: string;
+    subtitle: string;
+    categories: SkillCategory[];
+  };
 }
 
-function SkillCard({ skill, index }: { skill: { name: string; level: number }; index: number }) {
-  const { ref, inView } = useInView({ threshold: 0.5, triggerOnce: true });
+const categoryLayoutClasses: Record<string, string> = {
+  frontend: 'md:col-span-7',
+  backend: 'md:col-span-5',
+  databases: 'md:col-span-4',
+  tools: 'md:col-span-4',
+  uiux: 'md:col-span-4',
+};
 
-  return (
-    <motion.div
-      ref={ref}
-      initial={{ opacity: 0, scale: 0.9, y: 20 }}
-      animate={inView ? { opacity: 1, scale: 1, y: 0 } : { opacity: 0, scale: 0.9, y: 20 }}
-      transition={{ duration: 0.5, delay: index * 0.1 }}
-      whileHover={{ y: -5 }}
-      className="glass rounded-xl p-6 transition-all duration-300 border border-slate-200 dark:border-white/5 hover:border-neon/30 hover:shadow-glow-sm"
-    >
-      <div className="flex items-center justify-between mb-4">
-        <h4 className="font-medium text-slate-900 dark:text-white">{skill.name}</h4>
-        <span className="text-neon text-xs font-bold px-2 py-1 bg-neon/10 rounded-full">{skill.level}%</span>
-      </div>
-      <div className="w-full bg-slate-200 dark:bg-graphite rounded-full h-1.5 overflow-hidden">
-        <motion.div
-          initial={{ width: 0 }}
-          animate={inView ? { width: `${skill.level}%` } : { width: 0 }}
-          transition={{ duration: 1, ease: [0.16, 1, 0.3, 1], delay: index * 0.1 + 0.3 }}
-          className="h-full bg-gradient-to-r from-neon via-neon-blue to-neon-purple rounded-full"
-        />
-      </div>
-    </motion.div>
-  );
-}
+const categoryAccentClasses: Record<string, string> = {
+  frontend: 'text-accent-bright bg-accent/10 border-accent/25',
+  backend: 'text-accent-cool bg-accent-cool/10 border-accent-cool/25',
+  databases: 'text-sky-300 bg-sky-400/10 border-sky-400/25',
+  tools: 'text-amber-300 bg-amber-400/10 border-amber-400/25',
+  uiux: 'text-fuchsia-300 bg-fuchsia-400/10 border-fuchsia-400/25',
+};
 
 export function Skills({ dict }: SkillsProps) {
-  const { ref, inView } = useInView({ threshold: 0.2, triggerOnce: true });
-
-  const containerVariants = {
-    hidden: { opacity: 0 },
-    visible: {
-      opacity: 1,
-      transition: {
-        staggerChildren: 0.1,
-        delayChildren: 0.2,
-      },
-    },
-  };
-
-  const itemVariants = {
-    hidden: { opacity: 0, y: 30 },
-    visible: {
-      opacity: 1,
-      y: 0,
-      transition: { duration: 0.6, ease: 'easeOut' },
-    },
-  };
-
   return (
-    <section id="skills" className="relative py-32 px-6 overflow-hidden">
-      <motion.div
-        ref={ref}
-        variants={containerVariants}
-        initial="hidden"
-        animate={inView ? 'visible' : 'hidden'}
-        className="max-w-7xl mx-auto"
-      >
-        <motion.div variants={itemVariants} className="flex flex-col items-center text-center mb-20">
-          <span className="text-neon text-sm font-semibold uppercase tracking-widest mb-4">
+    <section
+      id="skills"
+      className="relative py-24 sm:py-28 lg:py-32 px-5 sm:px-6 lg:px-8 bg-bg-primary overflow-hidden"
+    >
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[780px] h-[420px] rounded-full bg-accent/[0.045] blur-[140px]"
+      />
+
+      <div className="relative z-10 max-w-7xl mx-auto">
+        <motion.div
+          initial={{ opacity: 0, y: 18 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.25 }}
+          transition={{ duration: 0.55 }}
+          className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-end mb-14"
+        >
+          <div className="lg:col-span-6">
+            <span className="section-eyebrow block mb-3">{dict.eyebrow}</span>
+            <h2 className="section-heading text-3xl sm:text-4xl lg:text-5xl font-bold">
+              {dict.title}
+            </h2>
+          </div>
+          <p className="lg:col-span-6 text-sm sm:text-base text-text-secondary leading-relaxed">
             {dict.subtitle}
-          </span>
-          <h2 className="text-4xl md:text-5xl font-black text-slate-900 dark:text-white">
-            {dict.title}
-          </h2>
+          </p>
         </motion.div>
 
-        <motion.div variants={containerVariants} initial="hidden" animate={inView ? 'visible' : 'hidden'}>
-          {dict.skill_groups.map((category: { title: string; skills: { name: string; level: number }[] }, categoryIndex: number) => (
-            <motion.div key={categoryIndex} variants={itemVariants} className="mb-16 last:mb-0">
-              <h3 className="text-xl font-bold mb-8 text-slate-800 dark:text-white/90 border-b border-slate-200 dark:border-white/10 pb-4 inline-block">{category.title}</h3>
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-                {category.skills.map((skill, index) => (
-                  <SkillCard key={index} skill={skill} index={index} />
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-5">
+          {dict.categories.map((cat, index) => (
+            <motion.article
+              key={cat.id}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.2 }}
+              transition={{ duration: 0.5, delay: index * 0.06, ease: [0.22, 1, 0.36, 1] }}
+              className={`${
+                categoryLayoutClasses[cat.id] || 'md:col-span-4'
+              } surface-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between group`}
+            >
+              <div>
+                <div className="flex items-center justify-between gap-3 mb-4">
+                  <span
+                    className={`px-2.5 py-1 rounded-md text-[10px] font-mono uppercase tracking-wider border ${
+                      categoryAccentClasses[cat.id] || 'text-accent-bright bg-accent/10 border-accent/25'
+                    }`}
+                  >
+                    0{index + 1} · {cat.items.length}
+                  </span>
+                </div>
+
+                <h3 className="font-display text-xl font-bold text-text-primary mb-2 tracking-tight">
+                  {cat.title}
+                </h3>
+                <p className="text-sm text-text-secondary leading-relaxed mb-6">
+                  {cat.description}
+                </p>
+              </div>
+
+              <div className="flex flex-wrap gap-2">
+                {cat.items.map((skill) => (
+                  <div
+                    key={skill}
+                    className="inline-flex items-center gap-2 px-3 py-2 rounded-xl bg-white/[0.028] border border-border-subtle hover:border-accent/40 hover:bg-white/[0.055] text-xs font-medium text-text-primary transition-all duration-200 cursor-default"
+                  >
+                    <TechIcon name={skill} className="w-4 h-4 text-text-secondary shrink-0" />
+                    <span>{skill}</span>
+                  </div>
                 ))}
               </div>
-            </motion.div>
+            </motion.article>
           ))}
-        </motion.div>
-      </motion.div>
+        </div>
+      </div>
     </section>
   );
 }

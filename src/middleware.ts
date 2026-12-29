@@ -21,7 +21,7 @@ export function middleware(request: NextRequest) {
 
 export const config = {
   matcher: [
-    // Skip all internal paths (_next)
-    "/((?!_next|api|favicon.ico|images|svg|og-image).*)",
+    // Skip Next.js internals, API routes, and static assets
+    "/((?!_next|api|favicon\\.ico|icon\\.svg|robots\\.txt|sitemap\\.xml|images|svg|og-image|.*\\.(?:svg|png|jpg|jpeg|gif|webp|ico)$).*)",
   ],
 };
