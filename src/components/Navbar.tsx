@@ -1,20 +1,26 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import Link from 'next/link';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useRouter, usePathname } from 'next/navigation';
 import { siteConfig } from '@/config/site';
 
 interface NavbarProps {
-  dict: Record<string, string>;
+  dict: {
+    home: string;
+    projects: string;
+    learning: string;
+    about: string;
+    contact: string;
+    open_menu: string;
+    close_menu: string;
+  };
   lang: string;
 }
 
-const SECTION_IDS = ['hero', 'about', 'skills', 'projects', 'journey', 'technologies', 'process', 'faq', 'contact'];
-
 export function Navbar({ dict, lang }: NavbarProps) {
   const [isScrolled, setIsScrolled] = useState(false);
-  const [activeSection, setActiveSection] = useState('hero');
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isLangMenuOpen, setIsLangMenuOpen] = useState(false);
 
@@ -22,13 +28,17 @@ export function Navbar({ dict, lang }: NavbarProps) {
   const pathname = usePathname();
 
   const navItems = [
-    { id: 'about', label: dict.about, href: '#about' },
-    { id: 'skills', label: dict.skills, href: '#skills' },
-    { id: 'projects', label: dict.projects, href: '#projects' },
-    { id: 'journey', label: dict.journey, href: '#journey' },
-    { id: 'process', label: dict.process, href: '#process' },
-    { id: 'faq', label: dict.faq, href: '#faq' },
+    { key: 'home', label: dict.home, href: `/${lang}` },
+    { key: 'projects', label: dict.projects, href: `/${lang}/projects` },
+    { key: 'learning', label: dict.learning, href: `/${lang}/learning` },
+    { key: 'about', label: dict.about, href: `/${lang}/about` },
   ];
+
+  const isActivePath = (href: string) => {
+    const normalized = pathname.replace(/\/+$/, '') || '/';
+    if (href === `/${lang}`) return normalized === `/${lang}`;
+    return normalized === href || normalized.startsWith(`${href}/`);
+  };
 
   const languages = [
     { code: 'uz', name: "O'zbek" },
@@ -43,32 +53,25 @@ export function Navbar({ dict, lang }: NavbarProps) {
     try {
       localStorage.setItem('portfolio-language', newLang);
     } catch {
-      // Ignore storage errors in private browsing
+      // Ignore storage failures
     }
     const updatedPath = pathname.startsWith(`/${lang}`)
-      ? pathname.replace(`/${lang}`, `/${newLang}`)
+      ? pathname.replace(new RegExp(`^/${lang}(?=/|$)`), `/${newLang}`)
       : `/${newLang}`;
     router.push(updatedPath);
   };
 
   useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY > 24);
-      const scrollPos = window.scrollY + 180;
-      for (let i = SECTION_IDS.length - 1; i >= 0; i--) {
-        const id = SECTION_IDS[i];
-        const el = document.getElementById(id);
-        if (el && el.offsetTop <= scrollPos) {
-          setActiveSection(id);
-          break;
-        }
-      }
-    };
-
+    const handleScroll = () => setIsScrolled(window.scrollY > 18);
     handleScroll();
     window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
+
+  useEffect(() => {
+    setIsMobileMenuOpen(false);
+    setIsLangMenuOpen(false);
+  }, [pathname]);
 
   useEffect(() => {
     const handleKey = (e: KeyboardEvent) => {
@@ -96,56 +99,54 @@ export function Navbar({ dict, lang }: NavbarProps) {
     <header
       className={`fixed top-0 left-0 right-0 z-[100] transition-all duration-300 ${
         isScrolled
-          ? 'bg-bg-primary/80 backdrop-blur-xl border-b border-border-subtle shadow-[0_10px_40px_-24px_rgba(0,0,0,0.9)]'
-          : 'bg-bg-primary/40 backdrop-blur-md border-b border-transparent'
+          ? 'bg-[#060A12]/85 backdrop-blur-2xl border-b border-border-subtle shadow-[0_12px_40px_-24px_rgba(0,0,0,0.95)]'
+          : 'bg-[#060A12]/45 backdrop-blur-md border-b border-transparent'
       }`}
     >
       <div className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 h-[72px] flex items-center justify-between gap-4">
         {/* Personal Brand */}
-        <a
-          href="#hero"
-          onClick={() => setActiveSection('hero')}
-          className="flex items-center gap-2.5 group shrink-0"
-        >
-          <span className="w-8 h-8 rounded-lg bg-bg-card border border-border-strong flex items-center justify-center font-display text-xs font-bold tracking-tight text-text-primary group-hover:border-accent/60 transition-colors">
+        <Link href={`/${lang}`} className="flex items-center gap-2.5 group shrink-0">
+          <span className="w-8 h-8 rounded-lg bg-bg-card border border-border-strong flex items-center justify-center font-display text-xs font-bold tracking-tight group-hover:border-accent/60 transition-colors">
             <span className="text-text-primary">K</span>
-            <span className="text-accent-bright">Q</span>
+            <span className="text-accent">Q</span>
           </span>
-          <span className="font-display font-semibold tracking-tight text-sm sm:text-base text-text-primary">
+          <span className="font-display font-bold tracking-[0.04em] text-sm sm:text-base text-text-primary">
             {siteConfig.shortName}
-            <span className="text-accent-bright">.</span>
+            <span className="text-accent">.</span>
           </span>
-        </a>
+        </Link>
 
-        {/* Desktop Nav */}
-        <nav aria-label="Primary" className="hidden lg:flex items-center gap-1 p-1 rounded-full bg-white/[0.025] border border-border-subtle">
+        {/* Desktop Multi-Page Navigation */}
+        <nav
+          aria-label="Primary"
+          className="hidden md:flex items-center gap-1 p-1 rounded-full bg-white/[0.03] border border-border-subtle"
+        >
           {navItems.map((item) => {
-            const isActive = activeSection === item.id;
+            const active = isActivePath(item.href);
             return (
-              <a
-                key={item.id}
+              <Link
+                key={item.key}
                 href={item.href}
-                onClick={() => setActiveSection(item.id)}
-                className={`relative px-3.5 py-1.5 rounded-full text-xs font-medium transition-colors duration-200 ${
-                  isActive ? 'text-white' : 'text-text-secondary hover:text-text-primary'
+                aria-current={active ? 'page' : undefined}
+                className={`relative px-4 py-1.5 rounded-full text-xs font-medium transition-colors duration-200 ${
+                  active ? 'text-white' : 'text-text-secondary hover:text-text-primary'
                 }`}
               >
-                {isActive && (
+                {active && (
                   <motion.span
-                    layoutId="nav-active-pill"
+                    layoutId="winter-nav-pill"
                     transition={{ type: 'spring', stiffness: 380, damping: 32 }}
-                    className="absolute inset-0 rounded-full bg-white/[0.08] border border-white/[0.09]"
+                    className="absolute inset-0 rounded-full bg-accent/15 border border-accent/35"
                   />
                 )}
                 <span className="relative z-10">{item.label}</span>
-              </a>
+              </Link>
             );
           })}
         </nav>
 
         {/* Right Controls */}
-        <div className="hidden lg:flex items-center gap-3 shrink-0">
-          {/* Language Dropdown */}
+        <div className="hidden md:flex items-center gap-3 shrink-0">
           <div className="relative" data-lang-switcher>
             <button
               type="button"
@@ -202,13 +203,20 @@ export function Navbar({ dict, lang }: NavbarProps) {
             </AnimatePresence>
           </div>
 
-          <a href="#contact" className="btn-primary px-4 py-2 rounded-full text-xs">
+          <Link
+            href={`/${lang}/contact`}
+            className={`${
+              isActivePath(`/${lang}/contact`)
+                ? 'btn-secondary border-accent/55 text-accent-bright'
+                : 'btn-primary'
+            } px-4 py-2 rounded-full text-xs`}
+          >
             {dict.contact}
-          </a>
+          </Link>
         </div>
 
         {/* Mobile Controls */}
-        <div className="flex items-center gap-2 lg:hidden">
+        <div className="flex items-center gap-2 md:hidden">
           <div className="flex items-center rounded-full bg-white/[0.03] border border-border-subtle p-0.5">
             {languages.map((item) => (
               <button
@@ -218,7 +226,7 @@ export function Navbar({ dict, lang }: NavbarProps) {
                 aria-label={item.name}
                 className={`px-2 py-1 rounded-full text-[10px] font-mono font-semibold transition-colors ${
                   lang === item.code
-                    ? 'bg-accent/25 text-accent-bright'
+                    ? 'bg-accent/20 text-accent-bright'
                     : 'text-text-muted hover:text-text-primary'
                 }`}
               >
@@ -253,38 +261,36 @@ export function Navbar({ dict, lang }: NavbarProps) {
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }}
-            className="lg:hidden overflow-hidden bg-bg-secondary/95 backdrop-blur-xl border-t border-border-subtle"
+            className="md:hidden overflow-hidden bg-bg-secondary/95 backdrop-blur-2xl border-t border-border-subtle"
           >
-            <nav aria-label="Mobile" className="px-5 py-5 flex flex-col gap-1">
+            <nav aria-label="Mobile" className="px-5 py-5 flex flex-col gap-1.5">
               {navItems.map((item) => {
-                const isActive = activeSection === item.id;
+                const active = isActivePath(item.href);
                 return (
-                  <a
-                    key={item.id}
+                  <Link
+                    key={item.key}
                     href={item.href}
-                    onClick={() => {
-                      setActiveSection(item.id);
-                      setIsMobileMenuOpen(false);
-                    }}
+                    aria-current={active ? 'page' : undefined}
+                    onClick={() => setIsMobileMenuOpen(false)}
                     className={`flex items-center justify-between px-4 py-3 rounded-xl text-sm font-medium transition-colors ${
-                      isActive
-                        ? 'bg-accent/15 text-accent-bright border border-accent/25'
+                      active
+                        ? 'bg-accent/15 text-accent-bright border border-accent/35'
                         : 'text-text-secondary hover:text-text-primary hover:bg-white/[0.04]'
                     }`}
                   >
                     <span>{item.label}</span>
                     <span className="text-text-muted text-xs">→</span>
-                  </a>
+                  </Link>
                 );
               })}
 
-              <a
-                href="#contact"
+              <Link
+                href={`/${lang}/contact`}
                 onClick={() => setIsMobileMenuOpen(false)}
-                className="btn-primary mt-3 py-3 rounded-xl text-sm w-full"
+                className="btn-primary mt-2.5 py-3 rounded-xl text-sm w-full"
               >
                 {dict.contact}
-              </a>
+              </Link>
             </nav>
           </motion.div>
         )}

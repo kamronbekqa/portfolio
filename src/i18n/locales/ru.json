@@ -1,294 +1,408 @@
 {
-  "navigation": {
+  "nav": {
+    "home": "Главная",
+    "projects": "Мои проекты",
+    "learning": "Обучение",
     "about": "Обо мне",
-    "skills": "Навыки",
-    "projects": "Проекты",
-    "journey": "Путь",
-    "technologies": "Стек",
-    "process": "Процесс",
-    "faq": "FAQ",
     "contact": "Контакты",
     "open_menu": "Открыть меню",
     "close_menu": "Закрыть меню"
   },
-  "hero": {
-    "badge": "Full-Stack и Frontend Разработчик",
-    "greeting": "Привет, я",
-    "name_first": "Камронбек",
-    "name_last": "Каюмов",
-    "summary": "Создаю чистые, адаптивные веб-приложения и full-stack платформы на React, Next.js, TypeScript, Node.js и Python / Django.",
-    "cta_primary": "Смотреть проекты",
-    "cta_secondary": "Связаться",
-    "github_label": "Профиль GitHub",
-    "scroll_hint": "Листайте ниже",
-    "code_title": "kamronbek.config.ts",
-    "stat_repos_value": "64",
-    "stat_repos_label": "Публичных репозитория",
-    "stat_langs_value": "UZ · EN · RU",
-    "stat_langs_label": "Мультиязычное портфолио",
-    "focus_label": "Фокус",
-    "focus_value": "Full-Stack веб-приложения"
+  "social": {
+    "telegram": "Telegram",
+    "telegram_handle": "@BEK_PAPK",
+    "telegram_note": "Самый быстрый способ связи",
+    "instagram": "Instagram",
+    "instagram_status": "Скоро",
+    "instagram_note": "Без ссылки, пока не указан реальный профиль",
+    "github": "GitHub",
+    "github_handle": "@kamronbekqa",
+    "github_note": "64 публичных репозитория"
   },
-  "about": {
-    "eyebrow": "01 / Обо мне",
-    "title": "Чистый код и продуманные интерфейсы",
-    "subtitle": "От адаптивного React-фронтенда до структурированного бэкенда на Django и Node.js — создаю практичные цифровые продукты.",
-    "narrative_title": "Кто я",
-    "narrative_body": "Я Камронбек Каюмов — веб-разработчик, сосредоточенный на создании современных, быстрых и удобных в поддержке приложений. Мне нравится соединять аккуратный UI-дизайн с надёжной серверной логикой, базами данных и архитектурой API.",
-    "narrative_footer": "Постоянно развиваюсь через реальные проекты и открыто публикую код на GitHub.",
-    "pillars_title": "Инженерные принципы",
-    "pillars": [
+  "home": {
+    "eyebrow": "BEKDEV · Зимняя версия",
+    "slides": [
       {
-        "title": "Скорость и ясность",
-        "description": "Понятная архитектура компонентов, быстрая загрузка и плавные взаимодействия без лишней сложности."
+        "id": "identity",
+        "eyebrow": "01 / Профиль",
+        "badge": "Full-Stack и Frontend Разработчик",
+        "title_first": "Камронбек",
+        "title_last": "Каюмов",
+        "subtitle": "Создаю чистые, атмосферные веб-приложения и full-stack платформы на React, Next.js, TypeScript, Node.js и Python / Django.",
+        "cta_primary": "Смотреть проекты",
+        "cta_secondary": "Связаться"
       },
       {
-        "title": "Full-Stack подход",
-        "description": "Понимание обеих сторон приложения — состояний UI, REST API, моделей данных и деплоя."
+        "id": "stack",
+        "eyebrow": "02 / Инженерия",
+        "badge": "Архитектура и движение",
+        "title_first": "От чистого UI",
+        "title_last": "к надёжным API",
+        "subtitle": "Соединяю продуманные тёмные интерфейсы с надёжным бэкендом, реляционными базами данных и мультиязычным Next.js App Router.",
+        "cta_primary": "Раздел обучения",
+        "cta_secondary": "Обо мне"
       },
       {
-        "title": "Внимание к деталям",
-        "description": "Сбалансированная типографика, контраст тёмной темы, доступность и адаптивная вёрстка."
+        "id": "featured",
+        "eyebrow": "03 / Главный проект",
+        "badge": "Живая платформа",
+        "title_first": "VoltMaxHub",
+        "title_last": "voltmaxhub.uz",
+        "subtitle": "Full-stack платформа аренды бесшумных и инверторных генераторов на React 19, Vite, Node.js, Prisma ORM и PostgreSQL.",
+        "cta_primary": "Открыть сайт",
+        "cta_secondary": "Все проекты"
+      },
+      {
+        "id": "ambitions",
+        "eyebrow": "04 / Направление",
+        "badge": "Постоянный рост",
+        "title_first": "Обучение через",
+        "title_last": "реальный код",
+        "subtitle": "Каждый репозиторий делает навыки сильнее — чище архитектура TypeScript, структурированнее Django API и выразительнее UI.",
+        "cta_primary": "Путь обучения",
+        "cta_secondary": "Написать"
       }
     ],
-    "goals_title": "Цели развития",
-    "goals": [
-      "Создавать масштабируемые full-stack платформы с чистой архитектурой",
-      "Углублять экспертизу в TypeScript, Next.js и PostgreSQL",
-      "Обеспечивать удобный пользовательский опыт на любых экранах"
-    ],
-    "interests_title": "Технические интересы",
-    "interests": [
-      "Современный React & Next.js",
-      "Проектирование REST API",
-      "Моделирование БД",
-      "Анимации и UI-системы",
-      "Деплой веб-приложений"
-    ],
-    "github_card_title": "Открытый код и проекты",
-    "github_card_body": "Изучайте репозитории, эксперименты и full-stack приложения на моём GitHub.",
-    "github_card_cta": "Открыть GitHub"
-  },
-  "skills": {
-    "eyebrow": "02 / Навыки",
-    "title": "Навыки по направлениям",
-    "subtitle": "Технологии и инструменты из моих реальных frontend и full-stack репозиториев — без условных процентов.",
-    "categories": [
+    "slider": {
+      "prev": "Предыдущий слайд",
+      "next": "Следующий слайд",
+      "pause_hint": "Наведите для паузы",
+      "go_to": "Перейти к слайду"
+    },
+    "portals_eyebrow": "Навигация BEKDEV",
+    "portals_title": "Разделы портфолио",
+    "portals": [
       {
-        "id": "frontend",
-        "title": "Frontend-разработка",
-        "description": "Современные компонентные интерфейсы, управление состоянием и адаптивная вёрстка.",
-        "items": ["React", "Next.js", "TypeScript", "JavaScript", "Vite", "Tailwind CSS", "HTML5", "CSS3", "Framer Motion"]
+        "key": "projects",
+        "index": "01",
+        "title": "Мои проекты",
+        "description": "Живая платформа VoltMaxHub и три реальных full-stack / Django демо-репозитория на GitHub.",
+        "cta": "Открыть проекты"
       },
       {
-        "id": "backend",
-        "title": "Backend-разработка",
-        "description": "Структурированная серверная логика, API, аутентификация и многомодульные бэкенды.",
-        "items": ["Node.js", "Express.js", "Python", "Django", "Django REST", "REST APIs", "JWT Auth"]
+        "key": "learning",
+        "index": "02",
+        "title": "Обучение",
+        "description": "Технологии в ежедневной практике, честные этапы, цели и проекты, созданные во время учёбы.",
+        "cta": "Открыть обучение"
       },
       {
-        "id": "databases",
-        "title": "Базы данных",
-        "description": "Реляционное и документное моделирование данных для веб-приложений.",
-        "items": ["PostgreSQL", "Prisma ORM", "MongoDB", "SQLite"]
+        "key": "about",
+        "index": "03",
+        "title": "Обо мне",
+        "description": "Профиль разработчика, интерактивный аватар в шапке Санты, принципы и FAQ.",
+        "cta": "Познакомиться"
       },
       {
-        "id": "tools",
-        "title": "Инструменты и процесс",
-        "description": "Контроль версий, деплой, линтинг и ежедневные инструменты разработки.",
-        "items": ["Git", "GitHub", "Vercel", "Netlify", "Render", "ESLint", "npm"]
-      },
-      {
-        "id": "uiux",
-        "title": "UI/UX",
-        "description": "Превращение структуры продукта в ясные, последовательные и доступные интерфейсы.",
-        "items": ["Responsive Design", "Design Systems", "Motion Design", "Accessibility", "Figma"]
+        "key": "contact",
+        "index": "04",
+        "title": "Контакты",
+        "description": "Связь через Telegram @BEK_PAPK, GitHub или форму с валидацией.",
+        "cta": "Написать сообщение"
       }
-    ]
+    ],
+    "social_eyebrow": "Ссылки",
+    "social_title": "Где меня найти",
+    "social_subtitle": "Привязаны только проверенные каналы. Instagram останется без ссылки, пока не указан реальный аккаунт."
   },
   "projects": {
-    "eyebrow": "03 / Избранные работы",
-    "title": "Реальные проекты на GitHub",
-    "subtitle": "Открытые репозитории с проверенным стеком. Превью представляют собой стилизованные макеты под тематику каждого проекта.",
-    "featured_badge": "Главный проект",
+    "eyebrow": "Избранные работы",
+    "title": "Мои проекты",
+    "subtitle": "Одна живая главная платформа и три проверенных демо-репозитория на GitHub. Превью — оригинальные стилизованные макеты под тематику каждого проекта.",
+    "featured_badge": "Главный · Онлайн",
+    "demo_badge": "Демо-сайт",
     "preview_label": "Макет интерфейса",
     "view_demo": "Открыть сайт",
-    "view_github": "Исходный код",
+    "view_github": "GitHub",
+    "repo_note": "Проверенной демо-ссылки пока нет — изучите исходный код на GitHub.",
     "categories": [
-      { "id": "all", "label": "Все" },
+      { "id": "all", "label": "Все (4)" },
+      { "id": "featured", "label": "Главный" },
       { "id": "fullstack", "label": "Full-Stack" },
-      { "id": "frontend", "label": "Frontend" },
-      { "id": "django", "label": "Python / Django" }
+      { "id": "django", "label": "Django / Python" }
     ],
     "items": [
       {
         "id": "voltmaxhub",
+        "badge": "Главный · Живая платформа",
         "title": "VoltMaxHub",
-        "subtitle": "Платформа аренды пауэрбанков",
-        "description": "Full-stack платформа с личным кабинетом, верификацией, заказами и мультиязычностью на базе React 19, Vite, Node.js, Prisma и PostgreSQL."
+        "subtitle": "Аренда бесшумных и инверторных генераторов",
+        "description": "Продакшн full-stack платформа voltmaxhub.uz с аккаунтами, верификацией, заказами и мультиязычностью на React 19, Vite, Node.js, Prisma ORM и PostgreSQL."
       },
       {
         "id": "pitsamaster",
+        "badge": "Demo Website 1",
         "title": "PitsaMaster",
         "subtitle": "Приложение для заказов",
-        "description": "Веб-приложение для заказа пиццы, объединяющее адаптивный фронтенд на React/Vite с Django REST API, маршрутизацией и слайдерами."
+        "description": "Адаптивное приложение для заказа пиццы: фронтенд на React 19 и Vite, Django REST API, маршрутизация и интерактивные слайдеры."
       },
       {
         "id": "coastal-dacha",
+        "badge": "Demo Website 2",
         "title": "Coastal Luxury Dacha",
         "subtitle": "Система бронирования",
-        "description": "Full-stack приложение для бронирования дач и отелей на React, Framer Motion, React Three Fiber, Django REST / Node.js и MongoDB."
+        "description": "Full-stack приложение бронирования дач и отелей на React, Framer Motion, React Three Fiber, Django REST / Node.js и MongoDB."
       },
       {
         "id": "online-course",
+        "badge": "Demo Website 3",
         "title": "Online Course Platform",
-        "subtitle": "Модульная система на Django",
-        "description": "Образовательная платформа на Django с отдельными приложениями для курсов, пользователей, заявок, платежей и кастомной админкой на HTMX и Tailwind CSS."
-      },
-      {
-        "id": "portfolio",
-        "title": "Личное портфолио",
-        "subtitle": "Тёмный редизайн на Next.js 15",
-        "description": "Мультиязычное (UZ, EN, RU) портфолио на Next.js App Router, TypeScript, Tailwind CSS и Framer Motion с единой тёмной дизайн-системой."
-      },
-      {
-        "id": "music-player",
-        "title": "Web Music Player",
-        "subtitle": "Аудиоплеер на Vanilla JS",
-        "description": "Лёгкий браузерный аудиоплеер с выбором треков, воспроизведением/паузой и регулировкой громкости на чистом JavaScript, HTML5 и CSS3."
+        "subtitle": "Модульная LMS на Django",
+        "description": "Образовательная платформа на Django с модулями курсов, пользователей, заявок, платежей и кастомной админкой на HTMX и Tailwind CSS."
       }
     ]
   },
-  "journey": {
-    "eyebrow": "04 / Путь",
-    "title": "Путь обучения и разработки",
-    "subtitle": "Честный обзор моего развития через реальные проекты и открытые репозитории.",
-    "items": [
+  "learning": {
+    "eyebrow": "Рост и практика",
+    "title": "Путь обучения",
+    "subtitle": "Честная карта технологий, с которыми я работаю, практикуюсь и развиваюсь — без выдуманных процентов.",
+    "filter_all": "Все направления",
+    "built_with_label": "Создано в процессе:",
+    "expand_hint": "Нажмите для заметок о проектах",
+    "collapse_hint": "Скрыть",
+    "categories": [
+      { "id": "frontend", "label": "Frontend" },
+      { "id": "backend", "label": "Backend" },
+      { "id": "languages", "label": "Языки" },
+      { "id": "workflow", "label": "Инструменты" }
+    ],
+    "cards": [
       {
-        "period": "2026 · Q3–Q4",
-        "tag": "Full-Stack архитектура",
-        "title": "Комплексные платформы и дизайн-системы",
-        "description": "Разработка VoltMaxHub с PostgreSQL, Prisma ORM и Node.js, а также полный тёмный редизайн мультиязычного портфолио на Next.js 15 и TypeScript."
+        "id": "react-next",
+        "category": "frontend",
+        "tech": "React & Next.js",
+        "status": "Основной фокус",
+        "summary": "Компонентная архитектура, многостраничные сайты на App Router, мультиязычность и управление состоянием.",
+        "built": "Фронтенд VoltMaxHub (React 19), интерфейс PitsaMaster и это портфолио BEKDEV (Next.js 15)."
       },
       {
-        "period": "2026 · Q1–Q2",
-        "tag": "Django и API",
-        "title": "Бэкенд-системы и интеграция с фронтендом",
-        "description": "Создание многомодульных бэкендов на Django и Django REST Framework для PitsaMaster, платформы онлайн-курсов и сервисов бронирования с React."
+        "id": "tailwind-motion",
+        "category": "frontend",
+        "tech": "Tailwind CSS & Framer Motion",
+        "status": "В работе",
+        "summary": "Тёмные дизайн-системы, адаптивные сетки, доступная анимация и плавные переходы.",
+        "built": "Зимняя дизайн-система BEKDEV, переходы hero-слайдера и интерактивные модальные окна."
+      },
+      {
+        "id": "vite-ui",
+        "category": "frontend",
+        "tech": "Vite и современный UI",
+        "status": "Уверенно",
+        "summary": "Быстрая сборка SPA, маршрутизация React Router, слайдеры и интеграция REST API.",
+        "built": "Фронтенды VoltMaxHub, PitsaMaster и BEK1."
+      },
+      {
+        "id": "node-prisma",
+        "category": "backend",
+        "tech": "Node.js, Express & Prisma",
+        "status": "Активная практика",
+        "summary": "REST API, реляционные схемы PostgreSQL, аутентификация и серверный деплой.",
+        "built": "Бэкенд платформы VoltMaxHub и Prisma-схема для PostgreSQL."
+      },
+      {
+        "id": "django-drf",
+        "category": "backend",
+        "tech": "Django & Django REST",
+        "status": "Основной фокус",
+        "summary": "Многомодульные Python-бэкенды, сериализаторы, JWT, кастомная админка и HTMX.",
+        "built": "PitsaMaster REST API, Online Course Platform и Django-бэкенд Coastal Luxury Dacha."
+      },
+      {
+        "id": "databases",
+        "category": "backend",
+        "tech": "PostgreSQL, MongoDB & SQLite",
+        "status": "Практика",
+        "summary": "Выбор между реляционными и документными БД, моделирование, миграции и деплой.",
+        "built": "PostgreSQL в VoltMaxHub и Online Course Platform; MongoDB в проекте Hotel."
+      },
+      {
+        "id": "typescript",
+        "category": "languages",
+        "tech": "TypeScript & JavaScript",
+        "status": "Основной фокус",
+        "summary": "Строгая типизация компонентов React, API-данных, маршрутов Next.js и асинхронной логики.",
+        "built": "Портфолио BEKDEV на строгом TypeScript и JS-приложения вроде Music Player."
+      },
+      {
+        "id": "python",
+        "category": "languages",
+        "tech": "Python",
+        "status": "В работе",
+        "summary": "Бэкенды на Django, REST API, миграции БД и скрипты автоматизации.",
+        "built": "Online Course Platform, бэкенд PitsaMaster, Hotel Django и эксперименты с ботами."
+      },
+      {
+        "id": "html-css",
+        "category": "languages",
+        "tech": "HTML5 & CSS3",
+        "status": "Прочная база",
+        "summary": "Семантическая вёрстка, доступность, CSS-переменные, анимации и адаптивные сетки.",
+        "built": "Все веб-проекты, включая зимний снежный слой и CSS/SVG превью проектов."
+      },
+      {
+        "id": "git-deploy",
+        "category": "workflow",
+        "tech": "Git, GitHub и хостинг",
+        "status": "Каждый день",
+        "summary": "Ветвление, чистые коммиты, открытые репозитории и деплой на Netlify, Vercel и Render.",
+        "built": "64 публичных репозитория на github.com/kamronbekqa и деплои Netlify / VoltMaxHub."
+      }
+    ],
+    "goals_eyebrow": "Следующие цели",
+    "goals_title": "Текущие цели обучения",
+    "goals": [
+      "Углубить архитектуру TypeScript в Next.js App Router и серверных API",
+      "Освоить индексацию, производительность запросов PostgreSQL и миграции Prisma",
+      "Делать ещё более выразительные, но лёгкие мобильные интерфейсы",
+      "Расширять автоматическое тестирование и надёжный деплой"
+    ],
+    "timeline_eyebrow": "Этапы",
+    "timeline_title": "Недавний прогресс",
+    "timeline": [
+      {
+        "period": "2026 · Зима",
+        "title": "Многостраничный зимний редизайн BEKDEV",
+        "description": "Портфолио переведено на отдельные страницы с арктической тёмной палитрой, hero-слайдером, интерактивным аватаром в шапке Санты, снегом, снежком и локальным ассистентом."
+      },
+      {
+        "period": "2026 · Осень",
+        "title": "Запуск платформы VoltMaxHub",
+        "description": "Реализована full-stack платформа аренды генераторов (voltmaxhub.uz) на React 19, Node.js, Prisma ORM и PostgreSQL."
+      },
+      {
+        "period": "2026 · Весна–Лето",
+        "title": "Full-Stack проекты на Django и React",
+        "description": "Созданы PitsaMaster, Coastal Luxury Dacha и платформа онлайн-курсов, объединяющие React с Django REST и HTMX."
       },
       {
         "period": "2025",
-        "tag": "Основы Frontend",
-        "title": "JavaScript, React и интерактивный UI",
-        "description": "Освоение базовых веб-технологий: HTML, CSS, работа с DOM, мини-приложения вроде Music Player и переход к компонентным проектам на React/Vite."
+        "title": "Основы JavaScript и Frontend",
+        "description": "Укреплены HTML, CSS, работа с DOM (Music Player) и переход к компонентным проектам на React/Vite."
       }
     ]
   },
-  "technologies": {
-    "eyebrow": "05 / Экосистема",
-    "title": "Основная технологическая экосистема",
-    "subtitle": "Инструменты сгруппированы по уровням для наглядности.",
-    "groups": [
+  "about": {
+    "eyebrow": "Профиль",
+    "title": "Обо мне",
+    "subtitle": "Разработчик из Узбекистана, создающий современные веб-приложения и продуманные интерфейсы.",
+    "avatar_cta": "Нажмите на аватар, чтобы открыть профиль",
+    "narrative_title": "Кто я",
+    "narrative_body": "Я Камронбек Каюмов (BEKDEV) — full-stack и frontend разработчик, превращающий реальные идеи в чистые, адаптивные и запоминающиеся веб-приложения. Мне важно, как ощущается интерфейс — ритм, контраст тёмной темы и ясность — на базе надёжного Node.js, Django и PostgreSQL.",
+    "narrative_body_2": "Основной опыт приходит из создания реальных проектов и открытого кода на GitHub. Будь то живая платформа вроде voltmaxhub.uz или авторское интерактивное портфолио — каждая деталь должна работать на результат.",
+    "modal": {
+      "close": "Закрыть профиль",
+      "role": "Full-Stack и Frontend Разработчик",
+      "intro": "Создаю чистые веб-платформы и тёмные интерактивные интерфейсы на React, Next.js, TypeScript, Node.js и Python / Django.",
+      "tech_title": "Основные технологии",
+      "interests_title": "Интересы",
+      "goals_title": "Цели",
+      "telegram_cta": "Написать в Telegram",
+      "github_cta": "Открыть GitHub"
+    },
+    "principles_title": "Мой подход к коду",
+    "principles": [
       {
-        "title": "Языки",
-        "items": ["TypeScript", "JavaScript", "Python", "HTML5", "CSS3"]
+        "title": "Ясность без шума",
+        "description": "Понятная структура компонентов, читаемый TypeScript и композиция, которая ведёт взгляд."
       },
       {
-        "title": "Фреймворки и UI",
-        "items": ["React", "Next.js", "Vite", "Tailwind CSS", "Framer Motion", "Django", "Express.js"]
+        "title": "Full-Stack мышление",
+        "description": "Связь продуманного фронтенда со структурированными REST API, схемами БД и деплоем."
       },
       {
-        "title": "Данные и деплой",
-        "items": ["PostgreSQL", "Prisma ORM", "MongoDB", "SQLite", "Git", "Vercel", "Netlify"]
+        "title": "Честное качество",
+        "description": "Никаких выдуманных цифр или фейковых демо — каждый проект ведёт на реальный код."
       }
-    ]
-  },
-  "process": {
-    "eyebrow": "06 / Процесс",
-    "title": "Как я работаю над проектом",
-    "subtitle": "Четыре последовательных этапа от идеи до запуска.",
-    "steps": [
+    ],
+    "interests_title": "Технические интересы",
+    "interests": [
+      "Интерактивные тёмные UI-системы",
+      "Full-Stack веб-платформы",
+      "Next.js App Router и i18n",
+      "Django REST и PostgreSQL",
+      "Осмысленная веб-анимация"
+    ],
+    "goals_title": "К чему стремлюсь",
+    "goals": [
+      "Выпускать больше продакшн full-stack продуктов высокого качества",
+      "Углублять системный дизайн, моделирование БД и TypeScript",
+      "Участвовать в амбициозных и аккуратно спроектированных проектах"
+    ],
+    "faq_eyebrow": "Короткие ответы",
+    "faq_title": "Частые вопросы",
+    "faq": [
       {
-        "number": "01",
-        "title": "Исследование и планирование",
-        "description": "Уточнение требований, сценариев пользователя, структуры данных и выбор подходящего стека."
+        "question": "Какие технологии вы используете чаще всего?",
+        "answer": "React, Next.js, TypeScript, Vite, Tailwind CSS и Framer Motion на фронтенде; Node.js/Express и Python/Django (DRF) на бэкенде с PostgreSQL, Prisma ORM, MongoDB или SQLite."
       },
       {
-        "number": "02",
-        "title": "UI/UX и дизайн",
-        "description": "Построение визуальной иерархии, адаптивной сетки, типографики, контраста тёмной темы и компонентов."
+        "question": "Какой проект сейчас работает онлайн?",
+        "answer": "VoltMaxHub доступен на https://voltmaxhub.uz, а это портфолио — на https://portfoliobekdev.netlify.app. Код остальных демо-проектов открыт на github.com/kamronbekqa."
       },
       {
-        "number": "03",
-        "title": "Разработка",
-        "description": "Чистый модульный код фронтенда и бэкенда, подключение API и баз данных, осмысленная анимация."
+        "question": "Как быстрее всего связаться?",
+        "answer": "Telegram (@BEK_PAPK, https://t.me/BEK_PAPK) — самый быстрый способ. Также можно открыть GitHub или форму на странице контактов."
       },
       {
-        "number": "04",
-        "title": "Тестирование и деплой",
-        "description": "Проверка адаптивности, устранение ошибок консоли и сборки, оптимизация ресурсов и публикация."
-      }
-    ]
-  },
-  "faq": {
-    "eyebrow": "07 / FAQ",
-    "title": "Частые вопросы",
-    "subtitle": "Короткие ответы о стеке, подходе к работе и сотрудничестве.",
-    "cta_note": "Есть другой вопрос?",
-    "cta_link": "Написать сообщение",
-    "items": [
-      {
-        "question": "На каких технологиях вы специализируетесь?",
-        "answer": "На фронтенде — React, Next.js, TypeScript, Vite, Tailwind CSS и Framer Motion. На бэкенде — Node.js/Express и Python/Django (Django REST Framework) с PostgreSQL, Prisma ORM, MongoDB или SQLite."
-      },
-      {
-        "question": "Можете ли вы разработать и фронтенд, и бэкенд?",
-        "answer": "Да. Несколько моих репозиториев объединяют фронтенд на React/Vite или Next.js с бэкендом на Django REST или Node.js, аутентификацией и базой данных."
-      },
-      {
-        "question": "На каких языках возможна работа и сайты?",
-        "answer": "Это портфолио поддерживает узбекский, английский и русский языки. Я могу общаться и разрабатывать мультиязычные веб-приложения на этих языках."
-      },
-      {
-        "question": "Где можно посмотреть ваш код?",
-        "answer": "Все представленные проекты ведут напрямую на публичные репозитории github.com/kamronbekqa — можно изучить структуру, зависимости и реализацию."
+        "question": "Какие языки поддерживаются?",
+        "answer": "Портфолио поддерживает узбекский, английский и русский языки. Я могу общаться и разрабатывать мультиязычные сайты на этих языках."
       }
     ]
   },
   "contact": {
-    "eyebrow": "08 / Контакты",
-    "title": "Давайте создадим проект вместе",
-    "subtitle": "Хотите обсудить сотрудничество, веб-проект или оставить отзыв? Воспользуйтесь формой или проверенными ссылками ниже.",
-    "channels_title": "Прямые ссылки",
-    "github_label": "GitHub",
-    "portfolio_label": "Сайт",
-    "availability_label": "Статус",
-    "availability_value": "Открыт к интересным веб-проектам и сотрудничеству",
+    "eyebrow": "Связаться",
+    "title": "Контакты",
+    "subtitle": "Есть идея веб-проекта, предложение о сотрудничестве или вопрос? Пишите напрямую в Telegram или через форму с проверкой.",
+    "channels_title": "Проверенные каналы",
+    "telegram_cta": "Открыть Telegram",
+    "github_cta": "Открыть GitHub",
+    "email_note": "Публичный email пока не указан. Самый быстрый прямой канал — Telegram (@BEK_PAPK).",
     "copy": "Копировать",
     "copied": "Скопировано",
+    "form_title": "Отправить сообщение",
     "form_name": "Имя",
     "form_name_placeholder": "Ваше имя",
     "form_email": "Email",
     "form_email_placeholder": "you@domain.com",
     "form_message": "Сообщение",
-    "form_message_placeholder": "Расскажите о проекте или идее...",
+    "form_message_placeholder": "Расскажите о проекте или вопросе...",
     "form_submit": "Отправить сообщение",
     "form_sending": "Отправка...",
     "err_name": "Пожалуйста, введите имя.",
     "err_email": "Пожалуйста, введите корректный email.",
     "err_message": "Пожалуйста, напишите минимум 10 символов.",
-    "status_success": "Сообщение успешно отправлено. Спасибо за обращение!",
-    "status_unconfigured": "Прямая отправка формы ещё не подключена к серверу (настройте NEXT_PUBLIC_FORM_API_URL или CONTACT_WEBHOOK_URL). Сообщение не отправлено — скопируйте его ниже или свяжитесь через GitHub.",
-    "status_error": "Не удалось отправить сообщение сейчас. Попробуйте позже или свяжитесь через GitHub.",
+    "status_success": "Сообщение успешно отправлено. Спасибо!",
+    "status_unconfigured": "Прямая отправка формы ещё не подключена к серверу (настройте CONTACT_WEBHOOK_URL или NEXT_PUBLIC_FORM_API_URL). Сообщение не отправлено — скопируйте его или напишите в Telegram @BEK_PAPK.",
+    "status_error": "Не удалось отправить сообщение сейчас. Попробуйте позже или напишите в Telegram @BEK_PAPK.",
     "copy_message": "Скопировать текст",
     "message_copied": "Текст скопирован"
   },
+  "snow": {
+    "hint": "Проведите или нажмите на сугроб, чтобы скатать снежок",
+    "reset": "Сбросить снежок"
+  },
+  "assistant": {
+    "button_label": "Спросить ассистента BEKDEV",
+    "title": "BEKDEV Guide",
+    "subtitle": "Локальный помощник · готов к AI API",
+    "close": "Закрыть помощника",
+    "placeholder": "Спросите о проектах, стеке, контактах...",
+    "send": "Отправить",
+    "greeting": "Привет! Я локальный гид по портфолио Камронбека. Спросите о проектах, технологиях, обучении или способах связи. (Примечание: ответы формируются локально из реальных данных портфолио — внешний AI API пока не подключён.)",
+    "suggestions": [
+      "Кто такой Камронбек?",
+      "Покажи проекты",
+      "Какой стек использует?",
+      "Что он сейчас изучает?",
+      "Как с ним связаться?"
+    ]
+  },
   "footer": {
-    "tagline": "Создание современных тёмных веб-интерфейсов и full-stack приложений.",
-    "nav_title": "Навигация",
+    "tagline": "BEKDEV — Тёмное зимнее многостраничное портфолио разработчика.",
+    "nav_title": "Страницы",
     "social_title": "Ссылки",
     "rights": "Все права защищены.",
-    "built_with": "Создано с Next.js, TypeScript и Framer Motion",
+    "built_with": "Создано с Next.js 15, TypeScript и Framer Motion",
     "back_to_top": "Наверх"
   }
 }

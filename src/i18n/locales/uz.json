@@ -1,294 +1,408 @@
 {
-  "navigation": {
+  "nav": {
+    "home": "Asosiy",
+    "projects": "Loyihalarim",
+    "learning": "O'rganish",
     "about": "Men haqimda",
-    "skills": "Ko'nikmalar",
-    "projects": "Loyihalar",
-    "journey": "Yo'lim",
-    "technologies": "Stek",
-    "process": "Jarayon",
-    "faq": "FAQ",
     "contact": "Aloqa",
     "open_menu": "Menyuni ochish",
     "close_menu": "Menyuni yopish"
   },
-  "hero": {
-    "badge": "Full-Stack va Frontend Dasturchi",
-    "greeting": "Salom, men",
-    "name_first": "Kamronbek",
-    "name_last": "Qayumov",
-    "summary": "React, Next.js, TypeScript, Node.js va Python / Django yordamida toza, moslashuvchan veb-ilovalar hamda full-stack platformalar yarataman.",
-    "cta_primary": "Loyihalarni ko'rish",
-    "cta_secondary": "Bog'lanish",
-    "github_label": "GitHub profil",
-    "scroll_hint": "Pastga suring",
-    "code_title": "kamronbek.config.ts",
-    "stat_repos_value": "64",
-    "stat_repos_label": "Ochiq GitHub repozitoriy",
-    "stat_langs_value": "UZ · EN · RU",
-    "stat_langs_label": "Ko'p tilli portfolio",
-    "focus_label": "Asosiy yo'nalish",
-    "focus_value": "Full-Stack veb-ilovalar"
+  "social": {
+    "telegram": "Telegram",
+    "telegram_handle": "@BEK_PAPK",
+    "telegram_note": "Bog'lanishning eng tez yo'li",
+    "instagram": "Instagram",
+    "instagram_status": "Tez kunda",
+    "instagram_note": "Tasdiqlangan profil qo'shilmaguncha havolasiz",
+    "github": "GitHub",
+    "github_handle": "@kamronbekqa",
+    "github_note": "64 ta ochiq repozitoriy"
   },
-  "about": {
-    "eyebrow": "01 / Men haqimda",
-    "title": "Toza kod va o'ylangan interfeyslarga e'tibor",
-    "subtitle": "Moslashuvchan React frontenddan tortib tuzilmaviy Django va Node.js backendgacha — amaliy raqamli mahsulotlar yarataman.",
-    "narrative_title": "Men kimman",
-    "narrative_body": "Men Kamronbek Qayumov — zamonaviy, tez va qo'llab-quvvatlashga qulay veb-ilovalar yaratishga e'tibor qaratgan dasturchiman. Nafis foydalanuvchi interfeysi bilan ishonchli backend mantiqi, ma'lumotlar bazasi va API arxitekturasini birlashtirishni yoqtiraman.",
-    "narrative_footer": "Haqiqiy loyihalar qurish va kodni GitHub’da ochiq ulashish orqali doimiy o'sib boraman.",
-    "pillars_title": "Muhandislik tamoyillari",
-    "pillars": [
+  "home": {
+    "eyebrow": "BEKDEV · Qishki versiya",
+    "slides": [
       {
-        "title": "Unumdorlik va aniqlik",
-        "description": "Ortiqcha yuklamalarsiz toza komponent tuzilmasi, tez yuklanish va silliq interaktivlik."
+        "id": "identity",
+        "eyebrow": "01 / Shaxsiyat",
+        "badge": "Full-Stack va Frontend Dasturchi",
+        "title_first": "Kamronbek",
+        "title_last": "Qayumov",
+        "subtitle": "React, Next.js, TypeScript, Node.js va Python / Django asosida toza, atmosfera yaratuvchi veb-ilovalar va full-stack platformalar yarataman.",
+        "cta_primary": "Loyihalarimni ko'rish",
+        "cta_secondary": "Bog'lanish"
       },
       {
-        "title": "Full-Stack yondashuv",
-        "description": "Ikkala tomonni tushunish — UI holatlari, REST API, ma'lumotlar modellari va deploy."
+        "id": "stack",
+        "eyebrow": "02 / Muhandislik",
+        "badge": "Arxitektura va Harakat",
+        "title_first": "Toza UIdan",
+        "title_last": "mustahkam APIgacha",
+        "subtitle": "O'ylangan qorong'i interfeyslarni ishonchli backend, relyatsion ma'lumotlar bazasi va ko'p tilli Next.js App Router arxitekturasi bilan bog'layman.",
+        "cta_primary": "O'rganish sahifasi",
+        "cta_secondary": "Men haqimda"
       },
       {
-        "title": "Tafsilotlarga e'tibor",
-        "description": "Muvozanatli tipografiya, qorong'i rejim kontrasti, qulaylik va moslashuvchan joylashuv."
+        "id": "featured",
+        "eyebrow": "03 / Asosiy loyiha",
+        "badge": "Ishlayotgan platforma",
+        "title_first": "VoltMaxHub",
+        "title_last": "voltmaxhub.uz",
+        "subtitle": "React 19, Vite, Node.js, Prisma ORM va PostgreSQL yordamida qurilgan shovqinsiz va inverterli generatorlar ijara platformasi.",
+        "cta_primary": "Saytni ochish",
+        "cta_secondary": "Barcha loyihalar"
+      },
+      {
+        "id": "ambitions",
+        "eyebrow": "04 / Yo'nalish",
+        "badge": "Doimiy o'sish",
+        "title_first": "Real kod orqali",
+        "title_last": "o'rganish",
+        "subtitle": "Har bir repozitoriy mahoratimni oshiradi — kuchliroq TypeScript arxitekturasi, toza Django API va boy interaktiv veb-tajribalar.",
+        "cta_primary": "O'rganish yo'lim",
+        "cta_secondary": "Xabar yuborish"
       }
     ],
-    "goals_title": "Rivojlanish maqsadlari",
-    "goals": [
-      "Toza arxitekturaga ega kengaytiriladigan full-stack platformalar yaratish",
-      "TypeScript, Next.js va PostgreSQL bo'yicha bilimlarni chuqurlashtirish",
-      "Barcha qurilmalarda qulay va sifatli foydalanuvchi tajribasini taqdim etish"
-    ],
-    "interests_title": "Texnik qiziqishlar",
-    "interests": [
-      "Zamonaviy React & Next.js",
-      "REST API loyihalash",
-      "Ma'lumotlar bazasi",
-      "Animatsiya va UI tizimlar",
-      "Veb deploy"
-    ],
-    "github_card_title": "Ochiq kod va loyihalar",
-    "github_card_body": "Barcha repozitoriylar, tajribalar va full-stack loyihalar bilan GitHub sahifamda tanishing.",
-    "github_card_cta": "GitHub’ga o'tish"
-  },
-  "skills": {
-    "eyebrow": "02 / Imkoniyatlar",
-    "title": "Yo'nalishlar bo'yicha ko'nikmalar",
-    "subtitle": "Frontend va full-stack repozitoriylarimda haqiqatda ishlatiladigan texnologiyalar — taxminiy foizlarsiz.",
-    "categories": [
+    "slider": {
+      "prev": "Oldingi slayd",
+      "next": "Keyingi slayd",
+      "pause_hint": "To'xtatish uchun olib boring",
+      "go_to": "Slaydga o'tish"
+    },
+    "portals_eyebrow": "BEKDEV bo'ylab",
+    "portals_title": "Sahifalar navigatsiyasi",
+    "portals": [
       {
-        "id": "frontend",
-        "title": "Frontend dasturlash",
-        "description": "Zamonaviy komponentli interfeyslar, holat boshqaruvi va moslashuvchan joylashuv.",
-        "items": ["React", "Next.js", "TypeScript", "JavaScript", "Vite", "Tailwind CSS", "HTML5", "CSS3", "Framer Motion"]
+        "key": "projects",
+        "index": "01",
+        "title": "Loyihalarim",
+        "description": "VoltMaxHub jonli platformasi hamda GitHub’dagi uchta real full-stack va Django demo repozitoriy.",
+        "cta": "Loyihalarni ochish"
       },
       {
-        "id": "backend",
-        "title": "Backend dasturlash",
-        "description": "Tuzilmaviy server mantiqi, API nuqtalari, autentifikatsiya va ko'p modulli backendlar.",
-        "items": ["Node.js", "Express.js", "Python", "Django", "Django REST", "REST APIs", "JWT Auth"]
+        "key": "learning",
+        "index": "02",
+        "title": "O'rganish",
+        "description": "Har kuni o'rganayotgan texnologiyalarim, halol bosqichlar, maqsadlar va amaliy natijalar.",
+        "cta": "O'rganish bo'limi"
       },
       {
-        "id": "databases",
-        "title": "Ma'lumotlar bazasi",
-        "description": "Veb-ilovalar va platformalar uchun relyatsion va hujjatli ma'lumot modellari.",
-        "items": ["PostgreSQL", "Prisma ORM", "MongoDB", "SQLite"]
+        "key": "about",
+        "index": "03",
+        "title": "Men haqimda",
+        "description": "Dasturchi profili, interaktiv Santa qalpoqli avatar, muhandislik tamoyillari va savol-javob.",
+        "cta": "Yaqinroq tanishing"
       },
       {
-        "id": "tools",
-        "title": "Vositalar va ish jarayoni",
-        "description": "Versiya nazorati, deploy, linting va kundalik dasturlash vositalari.",
-        "items": ["Git", "GitHub", "Vercel", "Netlify", "Render", "ESLint", "npm"]
-      },
-      {
-        "id": "uiux",
-        "title": "UI/UX",
-        "description": "Mahsulot tuzilmasini tushunarli, izchil va qulay interfeyslarga aylantirish.",
-        "items": ["Responsive Design", "Design Systems", "Motion Design", "Accessibility", "Figma"]
+        "key": "contact",
+        "index": "04",
+        "title": "Aloqa",
+        "description": "Telegram @BEK_PAPK, GitHub yoki tekshiriluvchi xabar formasi orqali bog'laning.",
+        "cta": "Suhbat boshlash"
       }
-    ]
+    ],
+    "social_eyebrow": "Tarmoqlar",
+    "social_title": "Meni toping",
+    "social_subtitle": "Faqat tasdiqlangan havolalar ulangan. Instagram haqiqiy username kiritilgach qo'shiladi."
   },
   "projects": {
-    "eyebrow": "03 / Tanlangan ishlar",
-    "title": "GitHub’dagi real loyihalar",
-    "subtitle": "Tekshirilgan texnologiya stekiga ega haqiqiy repozitoriylar. Prevyular har bir loyiha mavzusiga mos stilizatsiya qilingan maketlardir.",
-    "featured_badge": "Asosiy loyiha",
+    "eyebrow": "Tanlangan ishlar",
+    "title": "Loyihalarim",
+    "subtitle": "Bitta jonli asosiy platforma va GitHub’dagi uchta tasdiqlangan demo repozitoriy. Prevyular loyiha yo'nalishiga mos original maketlardir — deploy skrinshotlari deb da'vo qilinmaydi.",
+    "featured_badge": "Asosiy · Jonli",
+    "demo_badge": "Demo sayt",
     "preview_label": "Interfeys maketi",
     "view_demo": "Jonli ko'rish",
-    "view_github": "Manba kodi",
+    "view_github": "GitHub",
+    "repo_note": "Tasdiqlangan jonli demo havola hali yo'q — to'liq kodni GitHub’da ko'ring.",
     "categories": [
-      { "id": "all", "label": "Barchasi" },
+      { "id": "all", "label": "Barchasi (4)" },
+      { "id": "featured", "label": "Asosiy" },
       { "id": "fullstack", "label": "Full-Stack" },
-      { "id": "frontend", "label": "Frontend" },
-      { "id": "django", "label": "Python / Django" }
+      { "id": "django", "label": "Django / Python" }
     ],
     "items": [
       {
         "id": "voltmaxhub",
+        "badge": "Asosiy · Jonli platforma",
         "title": "VoltMaxHub",
-        "subtitle": "Powerbank ijara platformasi",
-        "description": "React 19, Vite, Node.js, Prisma va PostgreSQL asosida yaratilgan foydalanuvchi kabineti, verifikatsiya, buyurtmalar va ko'p tilli qo'llab-quvvatlashga ega full-stack platforma."
+        "subtitle": "Shovqinsiz va inverterli generatorlar ijarasi",
+        "description": "React 19, Vite, Node.js, Prisma ORM va PostgreSQL asosida yaratilgan foydalanuvchi kabineti, verifikatsiya, buyurtmalar va ko'p tilli voltmaxhub.uz ijara platformasi."
       },
       {
         "id": "pitsamaster",
+        "badge": "Demo Website 1",
         "title": "PitsaMaster",
-        "subtitle": "Buyurtma veb-ilovasi",
-        "description": "Moslashuvchan React/Vite frontend hamda Django REST API backend, sahifa navigatsiyasi va interaktiv slayderlarni birlashtirgan pitsa buyurtma ilovasi."
+        "subtitle": "Buyurtma berish veb-ilovasi",
+        "description": "React 19 va Vite frontendini Django REST API backend, sahifa navigatsiyasi va interaktiv slayderlar bilan birlashtirgan moslashuvchan buyurtma ilovasi."
       },
       {
         "id": "coastal-dacha",
+        "badge": "Demo Website 2",
         "title": "Coastal Luxury Dacha",
         "subtitle": "Band qilish platformasi",
-        "description": "React, Framer Motion, React Three Fiber, Django REST / Node.js va MongoDB texnologiyalarini jamlagan dacha hamda mehmonxona band qilish tizimi."
+        "description": "Interaktiv React UI, Framer Motion, React Three Fiber, Django REST / Node.js API va MongoDB bilan ishlangan dacha hamda mehmonxona band qilish tizimi."
       },
       {
         "id": "online-course",
+        "badge": "Demo Website 3",
         "title": "Online Course Platform",
-        "subtitle": "Ko'p modulli Django tizimi",
-        "description": "Kurslar, foydalanuvchilar, arizalar, to'lovlar va maxsus admin panelga ega HTMX hamda Tailwind CSS bilan qurilgan Django ta'lim platformasi."
-      },
-      {
-        "id": "portfolio",
-        "title": "Shaxsiy Portfolio",
-        "subtitle": "Next.js 15 qorong'i dizayn",
-        "description": "Next.js App Router, TypeScript, Tailwind CSS va Framer Motion asosida maxsus qorong'i dizayn tizimi bilan qayta yaratilgan ko'p tilli (UZ, EN, RU) portfolio."
-      },
-      {
-        "id": "music-player",
-        "title": "Web Music Player",
-        "subtitle": "Vanilla JS audio ilova",
-        "description": "Sof JavaScript, HTML5 va CSS3 yordamida yaratilgan trek tanlash, ijro/pauza va ovoz boshqaruviga ega yengil brauzer audio pleyeri."
+        "subtitle": "Ko'p modulli Django ta'lim tizimi",
+        "description": "Kurslar, foydalanuvchilar, arizalar, to'lovlar va HTMX/Tailwind CSS bilan qurilgan maxsus admin panelga ega tuzilmaviy Django platformasi."
       }
     ]
   },
-  "journey": {
-    "eyebrow": "04 / Yo'lim",
-    "title": "O'rganish va rivojlanish yo'li",
-    "subtitle": "Real loyihalar va ochiq repozitoriylar orqali dasturlash bo'yicha bosib o'tilgan bosqichlar.",
-    "items": [
+  "learning": {
+    "eyebrow": "O'sish va amaliyot",
+    "title": "O'rganish sahifasi",
+    "subtitle": "Amalda ishlatadigan va chuqurlashtirayotgan texnologiyalarimning halol xaritasi — taxminiy foizlarsiz.",
+    "filter_all": "Barchasi",
+    "built_with_label": "Shu orqali qurilgan:",
+    "expand_hint": "Loyiha izohlari uchun bosing",
+    "collapse_hint": "Yopish",
+    "categories": [
+      { "id": "frontend", "label": "Frontend" },
+      { "id": "backend", "label": "Backend" },
+      { "id": "languages", "label": "Tillar" },
+      { "id": "workflow", "label": "Vositalar" }
+    ],
+    "cards": [
       {
-        "period": "2026 · Q3–Q4",
-        "tag": "Full-Stack arxitektura",
-        "title": "To'liq platformalar va dizayn tizimlari",
-        "description": "PostgreSQL, Prisma ORM va Node.js asosidagi VoltMaxHub platformasi hamda Next.js 15 va TypeScript’da ko'p tilli qorong'i portfolioni ishlab chiqish."
+        "id": "react-next",
+        "category": "frontend",
+        "tech": "React & Next.js",
+        "status": "Asosiy yo'nalish",
+        "summary": "Komponent arxitekturasi, App Router ko'p sahifali saytlar, ko'p tilli marshrutlash va interaktiv UI holatlari.",
+        "built": "VoltMaxHub frontendi (React 19), PitsaMaster UI va BEKDEV ko'p sahifali portfoliosi (Next.js 15)."
       },
       {
-        "period": "2026 · Q1–Q2",
-        "tag": "Django va API",
-        "title": "Backend tizimlar va frontend integratsiyasi",
-        "description": "PitsaMaster, Online Course Platform va band qilish ilovalari uchun React frontend bilan bog'langan Django va Django REST Framework backendlarini qurish."
+        "id": "tailwind-motion",
+        "category": "frontend",
+        "tech": "Tailwind CSS & Framer Motion",
+        "status": "Faol ishlataman",
+        "summary": "Qorong'i dizayn tizimlari, moslashuvchan gridlar, qulay animatsiyalar va silliq sahifa o'tishlari.",
+        "built": "BEKDEV qishki dizayn tizimi, hero slayd animatsiyalari va interaktiv modallar."
+      },
+      {
+        "id": "vite-ui",
+        "category": "frontend",
+        "tech": "Vite va zamonaviy UI",
+        "status": "Qulay",
+        "summary": "Tez SPA yig'ish, React Router navigatsiyasi, slayderlar va REST API integratsiyasi.",
+        "built": "VoltMaxHub, PitsaMaster va BEK1 frontend ilovalari."
+      },
+      {
+        "id": "node-prisma",
+        "category": "backend",
+        "tech": "Node.js, Express & Prisma",
+        "status": "Amaliyotda",
+        "summary": "REST API nuqtalari, PostgreSQL relyatsion sxemalari, autentifikatsiya va server deploy.",
+        "built": "VoltMaxHub platforma backendi va PostgreSQL Prisma sxemasi."
+      },
+      {
+        "id": "django-drf",
+        "category": "backend",
+        "tech": "Django & Django REST",
+        "status": "Asosiy yo'nalish",
+        "summary": "Ko'p modulli Python backendlar, serializerlar, JWT autentifikatsiya, maxsus admin panel va HTMX.",
+        "built": "PitsaMaster REST backendi, Online Course Platform va Coastal Luxury Dacha Django API."
+      },
+      {
+        "id": "databases",
+        "category": "backend",
+        "tech": "PostgreSQL, MongoDB & SQLite",
+        "status": "Amaliyotda",
+        "summary": "Relyatsion va hujjatli bazalarni tanlash, modellar, migratsiyalar va deploy jarayoni.",
+        "built": "VoltMaxHub va Online Course Platform’da PostgreSQL; Hotel ilovasida MongoDB."
+      },
+      {
+        "id": "typescript",
+        "category": "languages",
+        "tech": "TypeScript & JavaScript",
+        "status": "Asosiy yo'nalish",
+        "summary": "React komponentlari, API ma'lumotlari va Next.js marshrutlari uchun qat'iy tiplash hamda asinxron mantiq.",
+        "built": "TypeScript’dagi BEKDEV portfolio va Music Player kabi JS mini-ilovalari."
+      },
+      {
+        "id": "python",
+        "category": "languages",
+        "tech": "Python",
+        "status": "Faol ishlataman",
+        "summary": "Django backendlar, REST API, migratsiyalar va avtomatlashtirish skriptlari.",
+        "built": "Online Course Platform, PitsaMaster backendi, Hotel Django va bot tajribalari."
+      },
+      {
+        "id": "html-css",
+        "category": "languages",
+        "tech": "HTML5 & CSS3",
+        "status": "Mustahkam asos",
+        "summary": "Semantik belgilash, qulaylik, CSS o'zgaruvchilar, animatsiyalar va moslashuvchan grid.",
+        "built": "Barcha veb-loyihalar, jumladan qishki qor qatlami va CSS/SVG loyiha prevyulari."
+      },
+      {
+        "id": "git-deploy",
+        "category": "workflow",
+        "tech": "Git, GitHub va Hosting",
+        "status": "Kundalik jarayon",
+        "summary": "Branchlar, toza commitlar, ochiq repozitoriylar hamda Netlify, Vercel va Render deploy.",
+        "built": "github.com/kamronbekqa’dagi 64 ta ochiq repozitoriy va Netlify / VoltMaxHub deploylari."
+      }
+    ],
+    "goals_eyebrow": "Keyingi maqsadlar",
+    "goals_title": "Hozirgi o'rganish maqsadlarim",
+    "goals": [
+      "Next.js App Router va server APIlarda TypeScript arxitekturasini chuqurlashtirish",
+      "PostgreSQL indekslash, so'rov tezligi va Prisma migratsiyalarini puxta egallash",
+      "Mobil qurilmalarda ham tez va qulay ishlaydigan interaktiv UIning sifatini oshirish",
+      "Avtomatlashtirilgan testlar va barqaror deploy jarayonlarini kengaytirish"
+    ],
+    "timeline_eyebrow": "Rivojlanish",
+    "timeline_title": "So'nggi bosqichlar",
+    "timeline": [
+      {
+        "period": "2026 · Qish",
+        "title": "BEKDEV Ko'p sahifali qishki dizayn",
+        "description": "Portfolio to'q arktik ranglar, hero slayd, Santa qalpoqli interaktiv avatar, qor yog'ishi, qorbo'ron/qor to'pi va mahalliy yordamchi bilan ko'p sahifali platformaga aylantirildi."
+      },
+      {
+        "period": "2026 · Kuz",
+        "title": "VoltMaxHub jonli platformasi",
+        "description": "React 19, Node.js, Prisma ORM va PostgreSQL asosida shovqinsiz va inverterli generatorlar ijara platformasi (voltmaxhub.uz) ishga tushirildi."
+      },
+      {
+        "period": "2026 · Bahor–Yoz",
+        "title": "Django va React Full-Stack loyihalar",
+        "description": "React frontendni Django REST va HTMX backend bilan bog'lagan PitsaMaster, Coastal Luxury Dacha va Online Course Platform yaratildi."
       },
       {
         "period": "2025",
-        "tag": "Frontend asoslari",
-        "title": "JavaScript, React va interaktiv UI",
-        "description": "HTML, CSS, JavaScript DOM interaktivligi, Music Player kabi kichik veb-ilovalar va React/Vite komponentli arxitekturasiga o'tish."
+        "title": "JavaScript va Frontend asoslari",
+        "description": "HTML, CSS, JavaScript DOM (Music Player) mustahkamlandi va React/Vite komponentli ilovalariga o'tildi."
       }
     ]
   },
-  "technologies": {
-    "eyebrow": "05 / Ekotizim",
-    "title": "Asosiy texnologiyalar ekotizimi",
-    "subtitle": "Eng ko'p foydalaniladigan vositalar qatlamlar bo'yicha tartiblangan.",
-    "groups": [
+  "about": {
+    "eyebrow": "Shaxsiyat",
+    "title": "Men haqimda",
+    "subtitle": "O'zbekistondan zamonaviy veb-ilovalar va qulay raqamli tajribalar yaratuvchi dasturchi.",
+    "avatar_cta": "Profilni ochish uchun avatarni bosing",
+    "narrative_title": "Men kimman",
+    "narrative_body": "Men Kamronbek Qayumov (BEKDEV) — real g'oyalarni toza, moslashuvchan va esda qolarli veb-ilovalarga aylantirishga ixtisoslashgan full-stack va frontend dasturchiman. Interfeys qulayligi, muvozanatli qorong'i kontrast va ishonchli Node.js, Django hamda PostgreSQL arxitekturasiga alohida e'tibor beraman.",
+    "narrative_body_2": "Bilimlarimning asosiy qismi real loyihalar qurish va kodni GitHub’da ochiq ulashishdan keladi. voltmaxhub.uz kabi jonli platforma bo'ladimi yoki maxsus interaktiv portfolio — har bir detal maqsadli bo'lishiga intilaman.",
+    "modal": {
+      "close": "Profilni yopish",
+      "role": "Full-Stack va Frontend Dasturchi",
+      "intro": "React, Next.js, TypeScript, Node.js va Python / Django bilan toza veb-platformalar hamda interaktiv qorong'i interfeyslar yarataman.",
+      "tech_title": "Asosiy texnologiyalar",
+      "interests_title": "Qiziqishlar",
+      "goals_title": "Maqsadlar",
+      "telegram_cta": "Telegramda yozish",
+      "github_cta": "GitHub’ni ochish"
+    },
+    "principles_title": "Kodga yondashuvim",
+    "principles": [
       {
-        "title": "Dasturlash tillari",
-        "items": ["TypeScript", "JavaScript", "Python", "HTML5", "CSS3"]
+        "title": "Ortiqchasiz aniqlik",
+        "description": "Toza komponent tuzilmasi, o'qishga qulay TypeScript va e'tiborni tabiiy yo'naltiruvchi joylashuv."
       },
       {
-        "title": "Freymvork va UI",
-        "items": ["React", "Next.js", "Vite", "Tailwind CSS", "Framer Motion", "Django", "Express.js"]
+        "title": "Full-Stack fikrlash",
+        "description": "Frontend holatini tuzilmaviy REST API, ma'lumotlar bazasi va real deploy bilan bog'lash."
       },
       {
-        "title": "Ma'lumot va Hosting",
-        "items": ["PostgreSQL", "Prisma ORM", "MongoDB", "SQLite", "Git", "Vercel", "Netlify"]
+        "title": "Halol sifat",
+        "description": "Bo'rttirilgan raqamlar yoki soxta demolar yo'q — har bir loyiha real kodga ulangan."
       }
-    ]
-  },
-  "process": {
-    "eyebrow": "06 / Ish jarayoni",
-    "title": "Loyiha ustida ishlash tartibi",
-    "subtitle": "G'oyadan tayyor deploy qilingan ilovagacha to'rt aniq bosqich.",
-    "steps": [
+    ],
+    "interests_title": "Dasturlash qiziqishlarim",
+    "interests": [
+      "Interaktiv qorong'i UI tizimlar",
+      "Full-Stack veb-platformalar",
+      "Next.js App Router va i18n",
+      "Django REST va PostgreSQL",
+      "Maqsadli veb animatsiyalar"
+    ],
+    "goals_title": "Maqsadlarim",
+    "goals": [
+      "Sifatli va real ishlaydigan full-stack mahsulotlar sonini oshirish",
+      "Tizim loyihalash, ma'lumotlar bazasi va TypeScript mahoratini chuqurlashtirish",
+      "Zamonaviy va puxta o'ylangan veb-loyihalarda hamkorlik qilish"
+    ],
+    "faq_eyebrow": "Tez javoblar",
+    "faq_title": "Ko'p so'raladigan savollar",
+    "faq": [
       {
-        "number": "01",
-        "title": "Tahlil va rejalash",
-        "description": "Talablarni aniqlashtirish, foydalanuvchi oqimi, ma'lumotlar tuzilmasi va mos texnologiya stekini tanlash."
+        "question": "Asosan qaysi texnologiyalardan foydalanasiz?",
+        "answer": "Frontendda React, Next.js, TypeScript, Vite, Tailwind CSS va Framer Motion; backendda Node.js/Express va Python/Django (DRF), bazalarda PostgreSQL, Prisma ORM, MongoDB yoki SQLite."
       },
       {
-        "number": "02",
-        "title": "UI/UX va dizayn",
-        "description": "Vizual ierarxiya, moslashuvchan grid, tipografiya, qorong'i rejim kontrasti va qayta ishlatiluvchi komponentlar."
+        "question": "Qaysi loyiha hozir jonli ishlayapti?",
+        "answer": "VoltMaxHub https://voltmaxhub.uz manzilida va ushbu portfolio https://portfoliobekdev.netlify.app manzilida jonli ishlaydi. Boshqa demo loyihalarning kodi github.com/kamronbekqa’da mavjud."
       },
       {
-        "number": "03",
-        "title": "Dasturlash",
-        "description": "Toza modulli frontend va backend kod yozish, API va bazalarni ulash hamda maqsadli animatsiyalar qo'shish."
+        "question": "Siz bilan qanday tez bog'lanish mumkin?",
+        "answer": "Eng tez yo'l — Telegram (@BEK_PAPK, https://t.me/BEK_PAPK). Shuningdek GitHub yoki Aloqa sahifasidagi formadan foydalanishingiz mumkin."
       },
       {
-        "number": "04",
-        "title": "Sinov va deploy",
-        "description": "Turli ekranlarda moslashuvchanlikni tekshirish, xatoliklarni bartaraf etish, optimallashtirish va joylashtirish."
-      }
-    ]
-  },
-  "faq": {
-    "eyebrow": "07 / FAQ",
-    "title": "Ko'p so'raladigan savollar",
-    "subtitle": "Texnologiya steki, ish jarayoni va hamkorlik haqida qisqa javoblar.",
-    "cta_note": "Boshqa savolingiz bormi?",
-    "cta_link": "Xabar yuboring",
-    "items": [
-      {
-        "question": "Asosan qaysi texnologiyalar bilan ishlaysiz?",
-        "answer": "Frontendda asosan React, Next.js, TypeScript, Vite, Tailwind CSS va Framer Motion. Backendda Node.js/Express va Python/Django (Django REST Framework), ma'lumotlar bazasi sifatida PostgreSQL, Prisma ORM, MongoDB yoki SQLite."
-      },
-      {
-        "question": "Loyihaning ham frontend, ham backend qismini qila olasizmi?",
-        "answer": "Ha. Bir nechta repozitoriylarimda React/Vite yoki Next.js frontendi Django REST yoki Node.js backendi, autentifikatsiya va ma'lumotlar bazasi bilan birlashtirilgan."
-      },
-      {
-        "question": "Qaysi tillarda muloqot va ko'p tilli saytlar mavjud?",
-        "answer": "Portfolio o'zbek, ingliz va rus tillarini qo'llab-quvvatlaydi. Shu tillarda muloqot qilish va ko'p tilli veb-ilovalar yaratish mumkin."
-      },
-      {
-        "question": "Kodlaringizni qayerda ko'rish mumkin?",
-        "answer": "Ko'rsatilgan barcha loyihalar bevosita github.com/kamronbekqa profilidagi ochiq repozitoriylarga ulangan — tuzilma va kodni erkin ko'rib chiqishingiz mumkin."
+        "question": "Qaysi tillarni qo'llab-quvvatlaysiz?",
+        "answer": "Portfolio o'zbek, ingliz va rus tillarini qo'llab-quvvatlaydi. Shu tillarda muloqot va ko'p tilli veb-ilovalar yaratish mumkin."
       }
     ]
   },
   "contact": {
-    "eyebrow": "08 / Aloqa",
-    "title": "Birgalikda yangi loyiha yarataylik",
-    "subtitle": "Hamkorlik, veb-loyiha muhokamasi yoki fikr bildirish uchun formadan yoki quyidagi tasdiqlangan havolalardan foydalaning.",
-    "channels_title": "To'g'ridan-to'g'ri havolalar",
-    "github_label": "GitHub",
-    "portfolio_label": "Jonli sayt",
-    "availability_label": "Holat",
-    "availability_value": "Qiziqarli veb-loyihalar va hamkorlikka ochiq",
+    "eyebrow": "Bog'lanish",
+    "title": "Aloqa",
+    "subtitle": "Veb-loyiha g'oyasi, hamkorlik yoki savolingiz bormi? To'g'ridan-to'g'ri Telegram’da yozing yoki tekshiriluvchi formadan foydalaning.",
+    "channels_title": "Tasdiqlangan kanallar",
+    "telegram_cta": "Telegramni ochish",
+    "github_cta": "GitHubni ochish",
+    "email_note": "Ochiq email manzili hozircha ko'rsatilmagan. Eng tez aloqa — Telegram (@BEK_PAPK).",
     "copy": "Nusxalash",
     "copied": "Nusxalandi",
+    "form_title": "Xabar yuborish",
     "form_name": "Ism",
     "form_name_placeholder": "Ismingiz",
     "form_email": "Email",
     "form_email_placeholder": "siz@domain.com",
     "form_message": "Xabar",
-    "form_message_placeholder": "Loyihangiz yoki g'oyangiz haqida yozing...",
+    "form_message_placeholder": "Loyihangiz yoki savolingiz haqida yozing...",
     "form_submit": "Xabar yuborish",
     "form_sending": "Yuborilmoqda...",
     "err_name": "Iltimos, ismingizni kiriting.",
     "err_email": "Iltimos, to'g'ri email manzilini kiriting.",
     "err_message": "Iltimos, kamida 10 ta belgi yozing.",
-    "status_success": "Xabaringiz muvaffaqiyatli yuborildi. Murojaatingiz uchun rahmat!",
-    "status_unconfigured": "Forma hali backendga ulanmagan (NEXT_PUBLIC_FORM_API_URL yoki CONTACT_WEBHOOK_URL sozlang). Xabar yuborilmadi — uni quyidan nusxalab olishingiz yoki GitHub orqali bog'lanishingiz mumkin.",
-    "status_error": "Hozir xabar yuborib bo'lmadi. Keyinroq urinib ko'ring yoki GitHub orqali bog'laning.",
+    "status_success": "Xabaringiz muvaffaqiyatli yuborildi. Rahmat!",
+    "status_unconfigured": "Forma hali backend webhook’ga ulanmagan (CONTACT_WEBHOOK_URL yoki NEXT_PUBLIC_FORM_API_URL sozlang). Xabar yuborilmadi — uni nusxalab oling yoki Telegram @BEK_PAPK orqali yozing.",
+    "status_error": "Hozir yuborib bo'lmadi. Keyinroq urinib ko'ring yoki Telegram @BEK_PAPK orqali bog'laning.",
     "copy_message": "Xabarni nusxalash",
     "message_copied": "Xabar nusxalandi"
   },
+  "snow": {
+    "hint": "Qor to'pi yasash uchun pastki qorni suring yoki bosing",
+    "reset": "Qor to'pini tozalash"
+  },
+  "assistant": {
+    "button_label": "BEKDEV yordamchisidan so'rang",
+    "title": "BEKDEV Guide",
+    "subtitle": "Mahalliy portfolio yordamchi · AIga tayyor",
+    "close": "Yordamchini yopish",
+    "placeholder": "Loyihalar, stek, aloqa haqida so'rang...",
+    "send": "Yuborish",
+    "greeting": "Salom! Men Kamronbekning mahalliy portfolio yordamchisiman. Loyihalar, texnologiya steki, o'rganish yo'li yoki aloqa haqida so'rashingiz mumkin. (Izoh: javoblar real portfolio ma'lumotlaridan lokal ishlaydi — tashqi AI API ulanmagan.)",
+    "suggestions": [
+      "Kamronbek kim?",
+      "Loyihalarini ko'rsat",
+      "Qaysi stekni ishlatadi?",
+      "Nimalarni o'rganmoqda?",
+      "Qanday bog'lanish mumkin?"
+    ]
+  },
   "footer": {
-    "tagline": "Zamonaviy qorong'i dizaynli veb-tajribalar va full-stack ilovalar yaratish.",
-    "nav_title": "Navigatsiya",
-    "social_title": "Havolalar",
+    "tagline": "BEKDEV — Qorong'i qishki ko'p sahifali dasturchi portfoliosi.",
+    "nav_title": "Sahifalar",
+    "social_title": "Aloqa",
     "rights": "Barcha huquqlar himoyalangan.",
-    "built_with": "Next.js, TypeScript va Framer Motion yordamida yaratilgan",
+    "built_with": "Next.js 15, TypeScript va Framer Motion bilan yaratilgan",
     "back_to_top": "Yuqoriga"
   }
 }

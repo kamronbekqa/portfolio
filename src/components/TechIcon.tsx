@@ -157,6 +157,22 @@ export function TechIcon({ name, className = 'w-5 h-5' }: TechIconProps) {
       </svg>
     );
   }
+  if (key.includes('telegram')) {
+    return (
+      <svg className={className} viewBox="0 0 24 24" fill="currentColor">
+        <path d="M21.9 4.6c.3-1.2-.8-2.2-1.9-1.7L2.8 9.6c-1.2.5-1.1 2.2.1 2.6l4.4 1.4 1.7 5.3c.3 1 1.6 1.2 2.3.4l2.4-2.6 4.7 3.5c.9.6 2.1.1 2.3-.9L21.9 4.6zM9.2 13.1l8.6-5.4-6.9 6.6-.4 3.1-1.3-4.3z" />
+      </svg>
+    );
+  }
+  if (key.includes('instagram')) {
+    return (
+      <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7">
+        <rect x="3" y="3" width="18" height="18" rx="5" />
+        <circle cx="12" cy="12" r="4" />
+        <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+      </svg>
+    );
+  }
   if (key.includes('github')) {
     return (
       <svg className={className} viewBox="0 0 24 24" fill="currentColor">

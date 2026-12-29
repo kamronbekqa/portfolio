@@ -1,294 +1,408 @@
 {
-  "navigation": {
-    "about": "About",
-    "skills": "Skills",
-    "projects": "Projects",
-    "journey": "Journey",
-    "technologies": "Stack",
-    "process": "Process",
-    "faq": "FAQ",
+  "nav": {
+    "home": "Home",
+    "projects": "My Projects",
+    "learning": "Learning",
+    "about": "About Me",
     "contact": "Contact",
     "open_menu": "Open menu",
     "close_menu": "Close menu"
   },
-  "hero": {
-    "badge": "Full-Stack & Frontend Developer",
-    "greeting": "Hi, I'm",
-    "name_first": "Kamronbek",
-    "name_last": "Qayumov",
-    "summary": "I build clean, responsive web applications and full-stack platforms using React, Next.js, TypeScript, Node.js, and Python / Django.",
-    "cta_primary": "View Projects",
-    "cta_secondary": "Contact Me",
-    "github_label": "GitHub Profile",
-    "scroll_hint": "Scroll to explore",
-    "code_title": "kamronbek.config.ts",
-    "stat_repos_value": "64",
-    "stat_repos_label": "Public GitHub Repos",
-    "stat_langs_value": "UZ · EN · RU",
-    "stat_langs_label": "Multilingual Portfolio",
-    "focus_label": "Current Focus",
-    "focus_value": "Full-Stack Web Apps"
+  "social": {
+    "telegram": "Telegram",
+    "telegram_handle": "@BEK_PAPK",
+    "telegram_note": "Fastest way to reach me",
+    "instagram": "Instagram",
+    "instagram_status": "Coming soon",
+    "instagram_note": "Unlinked until verified account is added",
+    "github": "GitHub",
+    "github_handle": "@kamronbekqa",
+    "github_note": "64 public repositories"
   },
-  "about": {
-    "eyebrow": "01 / About",
-    "title": "Focused on clean code and thoughtful interfaces",
-    "subtitle": "From responsive React frontends to structured Django and Node.js backends — building practical digital products end to end.",
-    "narrative_title": "Who I Am",
-    "narrative_body": "I'm Kamronbek Qayumov, a web developer focused on crafting modern, fast, and maintainable applications. I enjoy bridging crisp user interface design with reliable backend logic, databases, and API architecture.",
-    "narrative_footer": "Always learning by building real projects and publishing code openly on GitHub.",
-    "pillars_title": "Engineering Principles",
-    "pillars": [
+  "home": {
+    "eyebrow": "BEKDEV · Winter Edition",
+    "slides": [
       {
-        "title": "Performance & Clarity",
-        "description": "Clean component structure, fast page loads, and smooth interactions without unnecessary bloat."
+        "id": "identity",
+        "eyebrow": "01 / Identity",
+        "badge": "Full-Stack & Frontend Developer",
+        "title_first": "Kamronbek",
+        "title_last": "Qayumov",
+        "subtitle": "Crafting clean, atmospheric web applications and full-stack platforms with React, Next.js, TypeScript, Node.js, and Python / Django.",
+        "cta_primary": "View My Projects",
+        "cta_secondary": "Contact Me"
       },
       {
-        "title": "Full-Stack Thinking",
-        "description": "Understanding both sides of the wire — UI states, REST APIs, relational data models, and deployment."
+        "id": "stack",
+        "eyebrow": "02 / Engineering",
+        "badge": "Architecture & Motion",
+        "title_first": "From crisp UI",
+        "title_last": "to solid APIs",
+        "subtitle": "I connect thoughtful dark interfaces with reliable backends, relational databases, and multilingual Next.js App Router architecture.",
+        "cta_primary": "Explore Learning",
+        "cta_secondary": "About Me"
       },
       {
-        "title": "Detail-Oriented UI",
-        "description": "Balanced typography, dark-mode contrast, accessibility, and intentional responsive layouts."
+        "id": "featured",
+        "eyebrow": "03 / Featured Build",
+        "badge": "Live Platform",
+        "title_first": "VoltMaxHub",
+        "title_last": "voltmaxhub.uz",
+        "subtitle": "A full-stack silent & inverter generator rental platform built with React 19, Vite, Node.js, Prisma ORM, and PostgreSQL.",
+        "cta_primary": "Open Live Site",
+        "cta_secondary": "All Projects"
+      },
+      {
+        "id": "ambitions",
+        "eyebrow": "04 / Direction",
+        "badge": "Always Building",
+        "title_first": "Learning by",
+        "title_last": "shipping real code",
+        "subtitle": "Every repository pushes my craft further — stronger TypeScript architecture, cleaner Django APIs, and richer interactive web experiences.",
+        "cta_primary": "View Learning Path",
+        "cta_secondary": "Send a Message"
       }
     ],
-    "goals_title": "Development Goals",
-    "goals": [
-      "Build scalable full-stack web platforms with clean architecture",
-      "Deepen expertise in TypeScript, Next.js, and PostgreSQL",
-      "Deliver polished, accessible user experiences across all screens"
-    ],
-    "interests_title": "Technical Interests",
-    "interests": [
-      "Modern React & Next.js",
-      "REST API Design",
-      "Database Modeling",
-      "Motion & UI Systems",
-      "Web Deployment"
-    ],
-    "github_card_title": "Open Source & Code",
-    "github_card_body": "Explore repositories, experiments, and full-stack projects on my GitHub.",
-    "github_card_cta": "Visit GitHub"
-  },
-  "skills": {
-    "eyebrow": "02 / Capabilities",
-    "title": "Skills organized by craft",
-    "subtitle": "Core technologies and tools used across my frontend and full-stack repositories — no arbitrary percentages.",
-    "categories": [
+    "slider": {
+      "prev": "Previous slide",
+      "next": "Next slide",
+      "pause_hint": "Hover to pause",
+      "go_to": "Go to slide"
+    },
+    "portals_eyebrow": "Explore BEKDEV",
+    "portals_title": "Navigate the portfolio",
+    "portals": [
       {
-        "id": "frontend",
-        "title": "Frontend Development",
-        "description": "Modern component-based interfaces, state management, and responsive layouts.",
-        "items": ["React", "Next.js", "TypeScript", "JavaScript", "Vite", "Tailwind CSS", "HTML5", "CSS3", "Framer Motion"]
+        "key": "projects",
+        "index": "01",
+        "title": "My Projects",
+        "description": "VoltMaxHub live platform plus three real full-stack & Django demo repositories from GitHub.",
+        "cta": "Browse projects"
       },
       {
-        "id": "backend",
-        "title": "Backend Development",
-        "description": "Structured server logic, API endpoints, authentication, and multi-app backends.",
-        "items": ["Node.js", "Express.js", "Python", "Django", "Django REST", "REST APIs", "JWT Auth"]
+        "key": "learning",
+        "index": "02",
+        "title": "Learning",
+        "description": "Technologies I study and use daily, honest progress stages, goals, and what I built along the way.",
+        "cta": "Open learning log"
       },
       {
-        "id": "databases",
-        "title": "Databases",
-        "description": "Relational and document data modeling for web applications and platforms.",
-        "items": ["PostgreSQL", "Prisma ORM", "MongoDB", "SQLite"]
+        "key": "about",
+        "index": "03",
+        "title": "About Me",
+        "description": "My developer identity, interactive Santa-hat avatar profile card, engineering principles, and FAQ.",
+        "cta": "Meet Kamronbek"
       },
       {
-        "id": "tools",
-        "title": "Tools & Workflow",
-        "description": "Version control, deployment pipelines, linting, and everyday development tooling.",
-        "items": ["Git", "GitHub", "Vercel", "Netlify", "Render", "ESLint", "npm"]
-      },
-      {
-        "id": "uiux",
-        "title": "UI/UX",
-        "description": "Translating product structure into clear, consistent, and accessible interfaces.",
-        "items": ["Responsive Design", "Design Systems", "Motion Design", "Accessibility", "Figma"]
+        "key": "contact",
+        "index": "04",
+        "title": "Contact",
+        "description": "Reach out via Telegram @BEK_PAPK, GitHub, or the validated message form.",
+        "cta": "Start a conversation"
       }
-    ]
+    ],
+    "social_eyebrow": "Connect",
+    "social_title": "Find me online",
+    "social_subtitle": "Only verified channels are linked. Instagram stays unlinked until my real handle is provided."
   },
   "projects": {
-    "eyebrow": "03 / Selected Work",
-    "title": "Built projects from GitHub",
-    "subtitle": "Real repositories with verified stacks. Interface previews are stylized mockups reflecting each project's domain.",
-    "featured_badge": "Featured Project",
+    "eyebrow": "Selected Work",
+    "title": "My Projects",
+    "subtitle": "One live flagship platform and three verified demo repositories from GitHub. Previews are original stylized concepts reflecting each project's category — not claims of deployed screenshots.",
+    "featured_badge": "Featured · Live",
+    "demo_badge": "Demo Website",
     "preview_label": "Stylized Preview",
     "view_demo": "Live Demo",
-    "view_github": "Source Code",
+    "view_github": "GitHub",
+    "repo_note": "No verified live demo URL yet — inspect full source code on GitHub.",
     "categories": [
-      { "id": "all", "label": "All" },
+      { "id": "all", "label": "All (4)" },
+      { "id": "featured", "label": "Featured" },
       { "id": "fullstack", "label": "Full-Stack" },
-      { "id": "frontend", "label": "Frontend" },
-      { "id": "django", "label": "Python / Django" }
+      { "id": "django", "label": "Django / Python" }
     ],
     "items": [
       {
         "id": "voltmaxhub",
+        "badge": "Featured · Live Platform",
         "title": "VoltMaxHub",
-        "subtitle": "Powerbank Rental Platform",
-        "description": "Full-stack web and rental platform featuring user accounts, verification flows, orders, and multilingual support built with React 19, Vite, Node.js, Prisma, and PostgreSQL."
+        "subtitle": "Silent & Inverter Generator Rental Platform",
+        "description": "Production full-stack rental platform at voltmaxhub.uz featuring user accounts, verification workflows, order handling, and multilingual support powered by React 19, Vite, Node.js, Prisma ORM, and PostgreSQL."
       },
       {
         "id": "pitsamaster",
+        "badge": "Demo Website 1",
         "title": "PitsaMaster",
-        "subtitle": "Ordering Web App",
-        "description": "Pizza ordering web application pairing a responsive React and Vite frontend with a Django REST API backend, client-side routing, and interactive sliders."
+        "subtitle": "Food Ordering Web App",
+        "description": "Responsive restaurant ordering platform combining a React 19 and Vite frontend with a Django REST API backend, client-side routing, and interactive sliders."
       },
       {
         "id": "coastal-dacha",
+        "badge": "Demo Website 2",
         "title": "Coastal Luxury Dacha",
-        "subtitle": "Property Booking App",
-        "description": "Full-stack dacha and hotel booking application combining React, Framer Motion, React Three Fiber, Django REST / Node.js, and MongoDB."
+        "subtitle": "Property Booking Web App",
+        "description": "Full-stack dacha and hotel booking application exploring interactive React UI, Framer Motion, React Three Fiber, Django REST / Node.js APIs, and MongoDB."
       },
       {
         "id": "online-course",
+        "badge": "Demo Website 3",
         "title": "Online Course Platform",
-        "subtitle": "Multi-App Django System",
-        "description": "Structured education platform built with Django featuring dedicated apps for courses, user accounts, applications, payments, and a custom admin panel with HTMX and Tailwind CSS."
-      },
-      {
-        "id": "portfolio",
-        "title": "Personal Portfolio",
-        "subtitle": "Next.js 15 Dark Redesign",
-        "description": "Multilingual (UZ, EN, RU) developer portfolio built with Next.js App Router, TypeScript, Tailwind CSS, and Framer Motion with a custom dark-only design system."
-      },
-      {
-        "id": "music-player",
-        "title": "Web Music Player",
-        "subtitle": "Vanilla JS Audio App",
-        "description": "Lightweight browser-based audio player with track selection, play/pause controls, and volume adjustment built purely with JavaScript, HTML5, and CSS3."
+        "subtitle": "Multi-App Django Education System",
+        "description": "Structured LMS platform built with Django separating courses, users, applications, payments, and a custom admin workspace with HTMX and Tailwind CSS."
       }
     ]
   },
-  "journey": {
-    "eyebrow": "04 / Journey",
-    "title": "Learning & building timeline",
-    "subtitle": "A transparent look at my development progression through real projects and repositories.",
-    "items": [
+  "learning": {
+    "eyebrow": "Growth & Practice",
+    "title": "Learning Journey",
+    "subtitle": "An honest map of the technologies I work with, actively practice, and explore — without arbitrary percentages.",
+    "filter_all": "All Areas",
+    "built_with_label": "Built while learning:",
+    "expand_hint": "Click card for project notes",
+    "collapse_hint": "Hide notes",
+    "categories": [
+      { "id": "frontend", "label": "Frontend" },
+      { "id": "backend", "label": "Backend" },
+      { "id": "languages", "label": "Languages" },
+      { "id": "workflow", "label": "Tools & Workflow" }
+    ],
+    "cards": [
       {
-        "period": "2026 · Q3–Q4",
-        "tag": "Full-Stack Architecture",
-        "title": "End-to-End Platforms & Design Systems",
-        "description": "Built multi-layer applications including VoltMaxHub with PostgreSQL, Prisma ORM, and Node.js alongside a redesigned dark-only multilingual portfolio in Next.js 15 and TypeScript."
+        "id": "react-next",
+        "category": "frontend",
+        "tech": "React & Next.js",
+        "status": "Core Focus",
+        "summary": "Building component architectures, App Router multi-page sites, multilingual routing, and interactive UI state.",
+        "built": "VoltMaxHub frontend (React 19), PitsaMaster UI, and this BEKDEV multi-page portfolio (Next.js 15)."
       },
       {
-        "period": "2026 · Q1–Q2",
-        "tag": "Django & APIs",
-        "title": "Backend Systems & Full-Stack Integration",
-        "description": "Developed multi-app Django and Django REST Framework backends powering PitsaMaster, an Online Course Platform, and booking workflows connected to React frontends."
+        "id": "tailwind-motion",
+        "category": "frontend",
+        "tech": "Tailwind CSS & Framer Motion",
+        "status": "Building With",
+        "summary": "Designing dark-mode design systems, responsive grids, accessible motion, and smooth page transitions.",
+        "built": "Winter edition BEKDEV design system, hero slider transitions, and interactive modals."
+      },
+      {
+        "id": "vite-ui",
+        "category": "frontend",
+        "tech": "Vite & Modern UI",
+        "status": "Comfortable",
+        "summary": "Fast SPA bundling, routing with React Router, sliders, and integrating REST APIs cleanly.",
+        "built": "VoltMaxHub, PitsaMaster, and BEK1 frontend applications."
+      },
+      {
+        "id": "node-prisma",
+        "category": "backend",
+        "tech": "Node.js, Express & Prisma",
+        "status": "Actively Practicing",
+        "summary": "REST API routes, relational schema modeling with PostgreSQL, authentication, and server deployments.",
+        "built": "VoltMaxHub platform backend and PostgreSQL Prisma schema."
+      },
+      {
+        "id": "django-drf",
+        "category": "backend",
+        "tech": "Django & Django REST",
+        "status": "Core Focus",
+        "summary": "Multi-app Python backends, serializers, JWT authentication, custom admin panels, and HTMX views.",
+        "built": "PitsaMaster REST backend, Online Course Platform, and Coastal Luxury Dacha Django API."
+      },
+      {
+        "id": "databases",
+        "category": "backend",
+        "tech": "PostgreSQL, MongoDB & SQLite",
+        "status": "Practicing",
+        "summary": "Choosing relational vs document storage, designing clean models, migrations, and local-to-prod workflows.",
+        "built": "PostgreSQL across VoltMaxHub and Online Course Platform; MongoDB exploration in Hotel app."
+      },
+      {
+        "id": "typescript",
+        "category": "languages",
+        "tech": "TypeScript & JavaScript",
+        "status": "Core Focus",
+        "summary": "Strong typing for React components, API payloads, Next.js routes, and clean asynchronous logic.",
+        "built": "BEKDEV portfolio in strict TypeScript and interactive JS mini-apps like Music Player."
+      },
+      {
+        "id": "python",
+        "category": "languages",
+        "tech": "Python",
+        "status": "Building With",
+        "summary": "Powering Django backends, REST APIs, database migrations, and automation scripts.",
+        "built": "Online Course Platform, PitsaMaster backend, Hotel Django backend, and bot experiments."
+      },
+      {
+        "id": "html-css",
+        "category": "languages",
+        "tech": "HTML5 & CSS3",
+        "status": "Solid Foundation",
+        "summary": "Semantic markup, accessibility, CSS variables, custom animations, and responsive grid mastery.",
+        "built": "All web projects including custom winter snowdrift visuals and CSS/SVG project previews."
+      },
+      {
+        "id": "git-deploy",
+        "category": "workflow",
+        "tech": "Git, GitHub & Hosting",
+        "status": "Daily Workflow",
+        "summary": "Branching, clean commits, open repositories, and deploying apps to Netlify, Vercel, and Render.",
+        "built": "64 public GitHub repositories at github.com/kamronbekqa and live deployments on Netlify & VoltMaxHub."
+      }
+    ],
+    "goals_eyebrow": "Next Milestones",
+    "goals_title": "Current Learning Goals",
+    "goals": [
+      "Master end-to-end TypeScript architecture across Next.js App Router and server APIs",
+      "Deepen PostgreSQL indexing, query performance, and Prisma migrations",
+      "Build richer interactive UIs while staying fast and accessible on mobile devices",
+      "Expand automated testing and clean deployment workflows"
+    ],
+    "timeline_eyebrow": "Progression",
+    "timeline_title": "Recent Milestones",
+    "timeline": [
+      {
+        "period": "2026 · Winter",
+        "title": "BEKDEV Multi-Page Winter Redesign",
+        "description": "Re-architected the portfolio into dedicated multilingual pages with a dark arctic palette, hero slider, interactive Santa-hat avatar, snowfall, snowball play, and smart local assistant."
+      },
+      {
+        "period": "2026 · Autumn",
+        "title": "VoltMaxHub Production Platform",
+        "description": "Shipped the full-stack silent & inverter generator rental platform (voltmaxhub.uz) with React 19, Node.js, Prisma ORM, and PostgreSQL."
+      },
+      {
+        "period": "2026 · Spring–Summer",
+        "title": "Django & React Full-Stack Projects",
+        "description": "Built PitsaMaster, Coastal Luxury Dacha, and the multi-app Online Course Platform connecting React frontends to Django REST and HTMX backends."
       },
       {
         "period": "2025",
-        "tag": "Frontend Foundations",
-        "title": "JavaScript, React & Interactive UI",
-        "description": "Focused on core web fundamentals — HTML, CSS, JavaScript DOM interactivity, small browser apps like Music Player, and transitioning into component-driven React & Vite projects."
+        "title": "JavaScript & Frontend Foundations",
+        "description": "Strengthened HTML, CSS, JavaScript DOM interactivity (Music Player), and transitioned into React/Vite component-based applications."
       }
     ]
   },
-  "technologies": {
-    "eyebrow": "05 / Ecosystem",
-    "title": "Core technology ecosystem",
-    "subtitle": "Grouped by layer for a clear view of the tools I reach for most often.",
-    "groups": [
+  "about": {
+    "eyebrow": "Identity",
+    "title": "About Me",
+    "subtitle": "Developer, builder, and problem solver crafting modern web experiences from Uzbekistan.",
+    "avatar_cta": "Click avatar to open profile",
+    "narrative_title": "Who I Am",
+    "narrative_body": "I'm Kamronbek Qayumov (BEKDEV), a full-stack and frontend developer focused on turning real ideas into clean, responsive, and memorable web applications. I care deeply about how an interface feels — smooth spacing, crisp dark contrast, and intuitive structure — backed by reliable Node.js, Django, and PostgreSQL engineering.",
+    "narrative_body_2": "Most of what I know comes from shipping actual projects and sharing code openly on GitHub. Whether it's a live rental platform like voltmaxhub.uz or a custom interactive portfolio, I aim to keep every detail purposeful.",
+    "modal": {
+      "close": "Close profile",
+      "role": "Full-Stack & Frontend Developer",
+      "intro": "Building clean web platforms and interactive dark-mode interfaces with React, Next.js, TypeScript, Node.js, and Python / Django.",
+      "tech_title": "Core Technologies",
+      "interests_title": "Interests",
+      "goals_title": "Goals",
+      "telegram_cta": "Message on Telegram",
+      "github_cta": "View GitHub"
+    },
+    "principles_title": "How I Approach Code",
+    "principles": [
       {
-        "title": "Languages",
-        "items": ["TypeScript", "JavaScript", "Python", "HTML5", "CSS3"]
+        "title": "Clarity Over Clutter",
+        "description": "Clean component hierarchy, readable TypeScript, and layouts that guide attention naturally."
       },
       {
-        "title": "Frameworks & UI",
-        "items": ["React", "Next.js", "Vite", "Tailwind CSS", "Framer Motion", "Django", "Express.js"]
+        "title": "Both Ends of the Stack",
+        "description": "Connecting polished frontend state with structured REST APIs, database schemas, and real deployment."
       },
       {
-        "title": "Data & Hosting",
-        "items": ["PostgreSQL", "Prisma ORM", "MongoDB", "SQLite", "Git", "Vercel", "Netlify"]
+        "title": "Honest Craft",
+        "description": "No inflated numbers or fake demos — every project links to real code and transparent architecture."
       }
-    ]
-  },
-  "process": {
-    "eyebrow": "06 / Workflow",
-    "title": "How I approach a project",
-    "subtitle": "Four focused phases from initial concept to deployed application.",
-    "steps": [
+    ],
+    "interests_title": "Development Interests",
+    "interests": [
+      "Interactive Dark UI Systems",
+      "Full-Stack Web Platforms",
+      "Next.js App Router & i18n",
+      "Django REST & PostgreSQL",
+      "Purposeful Web Motion"
+    ],
+    "goals_title": "What I'm Working Toward",
+    "goals": [
+      "Ship more production-ready full-stack products with measurable quality",
+      "Deepen system design, database modeling, and TypeScript fluency",
+      "Collaborate on ambitious, well-crafted web applications"
+    ],
+    "faq_eyebrow": "Quick Answers",
+    "faq_title": "Frequently Asked Questions",
+    "faq": [
       {
-        "number": "01",
-        "title": "Discovery & Planning",
-        "description": "Clarify requirements, map user flows, define data structures, and choose the right stack for the problem."
+        "question": "What technologies do you use most?",
+        "answer": "React, Next.js, TypeScript, Vite, Tailwind CSS, and Framer Motion on the frontend; Node.js/Express and Python/Django (DRF) on the backend with PostgreSQL, Prisma ORM, MongoDB, or SQLite."
       },
       {
-        "number": "02",
-        "title": "UI/UX & Design",
-        "description": "Establish visual hierarchy, responsive grid systems, typography, dark-mode contrast, and reusable components."
+        "question": "Which project is currently live?",
+        "answer": "VoltMaxHub is live at https://voltmaxhub.uz, alongside this portfolio at https://portfoliobekdev.netlify.app. The other demo websites have open source code on github.com/kamronbekqa."
       },
       {
-        "number": "03",
-        "title": "Development",
-        "description": "Write clean, modular frontend and backend code, wire APIs and databases, and add purposeful motion."
+        "question": "How can I contact you directly?",
+        "answer": "Telegram (@BEK_PAPK at https://t.me/BEK_PAPK) is the fastest way to reach me. You can also check my GitHub or use the Contact page form."
       },
       {
-        "number": "04",
-        "title": "Testing & Deployment",
-        "description": "Check responsiveness across viewports, fix console or build issues, optimize assets, and deploy cleanly."
-      }
-    ]
-  },
-  "faq": {
-    "eyebrow": "07 / FAQ",
-    "title": "Common questions",
-    "subtitle": "Quick answers about my stack, workflow, and how we can collaborate.",
-    "cta_note": "Have a different question?",
-    "cta_link": "Send a message",
-    "items": [
-      {
-        "question": "What technologies do you focus on?",
-        "answer": "On the frontend I primarily work with React, Next.js, TypeScript, Vite, Tailwind CSS, and Framer Motion. On the backend I use Node.js/Express and Python/Django (including Django REST Framework) with PostgreSQL, Prisma ORM, MongoDB, or SQLite."
-      },
-      {
-        "question": "Can you build both the frontend and backend of a project?",
-        "answer": "Yes. Several of my repositories combine a React/Vite or Next.js frontend with a structured Django REST or Node.js backend, authentication, and database persistence."
-      },
-      {
-        "question": "Which languages do you support for websites and communication?",
+        "question": "Which languages do you support?",
         "answer": "This portfolio supports Uzbek, English, and Russian. I can build multilingual web applications and communicate in these languages."
-      },
-      {
-        "question": "How can I review your code?",
-        "answer": "All showcased projects link directly to their public GitHub repositories at github.com/kamronbekqa so you can inspect the structure, dependencies, and implementation details."
       }
     ]
   },
   "contact": {
-    "eyebrow": "08 / Contact",
-    "title": "Let's build something together",
-    "subtitle": "Interested in collaborating, discussing a web project, or sharing feedback? Reach out using the form or verified links below.",
-    "channels_title": "Direct Channels",
-    "github_label": "GitHub",
-    "portfolio_label": "Live Site",
-    "availability_label": "Status",
-    "availability_value": "Open to interesting web projects & collaboration",
+    "eyebrow": "Get In Touch",
+    "title": "Contact",
+    "subtitle": "Have a web project idea, collaboration inquiry, or question about my work? Reach out directly on Telegram or use the validated form.",
+    "channels_title": "Verified Channels",
+    "telegram_cta": "Open Telegram",
+    "github_cta": "Open GitHub",
+    "email_note": "No public email address is currently listed. Telegram (@BEK_PAPK) is the fastest direct channel.",
     "copy": "Copy",
     "copied": "Copied",
+    "form_title": "Send a Message",
     "form_name": "Name",
     "form_name_placeholder": "Your name",
     "form_email": "Email",
     "form_email_placeholder": "you@domain.com",
     "form_message": "Message",
-    "form_message_placeholder": "Tell me about your project or idea...",
+    "form_message_placeholder": "Tell me about your project or question...",
     "form_submit": "Send Message",
     "form_sending": "Sending...",
     "err_name": "Please enter your name.",
     "err_email": "Please enter a valid email address.",
     "err_message": "Please write at least 10 characters.",
     "status_success": "Your message was sent successfully. Thank you for reaching out!",
-    "status_unconfigured": "Direct form delivery is not connected to a backend yet (configure NEXT_PUBLIC_FORM_API_URL or CONTACT_WEBHOOK_URL). No message was sent — please copy your message below or connect via GitHub.",
-    "status_error": "Could not send your message right now. Please try again later or reach out via GitHub.",
+    "status_unconfigured": "Direct form delivery is not connected to a backend webhook yet (configure CONTACT_WEBHOOK_URL or NEXT_PUBLIC_FORM_API_URL). No message was sent — please copy your message or reach out on Telegram @BEK_PAPK.",
+    "status_error": "Could not send your message right now. Please try again later or message me on Telegram @BEK_PAPK.",
     "copy_message": "Copy Message",
     "message_copied": "Message Copied"
   },
+  "snow": {
+    "hint": "Move or tap the snowdrift to roll a snowball",
+    "reset": "Reset snowball"
+  },
+  "assistant": {
+    "button_label": "Ask BEKDEV Assistant",
+    "title": "BEKDEV Guide",
+    "subtitle": "Local portfolio assistant · AI-ready",
+    "close": "Close assistant",
+    "placeholder": "Ask about projects, stack, contact...",
+    "send": "Send",
+    "greeting": "Hi! I'm Kamronbek's local portfolio guide. Ask me anything about his projects, tech stack, learning journey, or how to get in touch. (Note: answers run locally from real portfolio data — no external AI API is active yet.)",
+    "suggestions": [
+      "Who is Kamronbek?",
+      "Show his projects",
+      "What stack does he use?",
+      "What is he learning?",
+      "How to contact him?"
+    ]
+  },
   "footer": {
-    "tagline": "Building modern dark-mode web experiences and full-stack applications.",
-    "nav_title": "Navigation",
-    "social_title": "Elsewhere",
+    "tagline": "BEKDEV — Midnight winter multi-page developer portfolio.",
+    "nav_title": "Pages",
+    "social_title": "Connect",
     "rights": "All rights reserved.",
-    "built_with": "Built with Next.js, TypeScript & Framer Motion",
-    "back_to_top": "Back to top"
+    "built_with": "Built with Next.js 15, TypeScript & Framer Motion",
+    "back_to_top": "Top"
   }
 }
