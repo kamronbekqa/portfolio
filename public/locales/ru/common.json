@@ -1,0 +1,24 @@
+{
+  "nav": {
+    "home": "Главная",
+    "about": "Обо мне",
+    "skills": "Навыки",
+    "services": "Услуги",
+    "projects": "Проекты",
+    "experience": "Опыт",
+    "testimonials": "Отзывы",
+    "technologies": "Технологии",
+    "process": "Процесс",
+    "faq": "FAQ",
+    "contact": "Контакты"
+  },
+  "buttons": {
+    "viewWork": "Посмотреть мои работы",
+    "getInTouch": "Связаться со мной",
+    "learnMore": "Узнать больше",
+    "viewProject": "Посмотреть проект",
+    "viewCode": "Посмотреть код",
+    "sendMessage": "Отправить сообщение"
+  },
+  "language": "Язык"
+}

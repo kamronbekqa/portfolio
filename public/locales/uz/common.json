@@ -1,0 +1,24 @@
+{
+  "nav": {
+    "home": "Bosh sahifa",
+    "about": "Men haqimda",
+    "skills": "Ko'nikmalar",
+    "services": "Xizmatlar",
+    "projects": "Loyihalar",
+    "experience": "Tajriba",
+    "testimonials": "Sharhlar",
+    "technologies": "Texnologiyalar",
+    "process": "Jarayon",
+    "faq": "FAQ",
+    "contact": "Aloqa"
+  },
+  "buttons": {
+    "viewWork": "Ishlarni ko'rish",
+    "getInTouch": "Bog'lanish",
+    "learnMore": "Ko'proq ma'lumot",
+    "viewProject": "Loyihani ko'rish",
+    "viewCode": "Kodni ko'rish",
+    "sendMessage": "Xabar yuborish"
+  },
+  "language": "Til"
+}

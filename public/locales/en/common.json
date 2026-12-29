@@ -1,0 +1,24 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "services": "Services",
+    "projects": "Projects",
+    "experience": "Experience",
+    "testimonials": "Testimonials",
+    "technologies": "Technologies",
+    "process": "Process",
+    "faq": "FAQ",
+    "contact": "Contact"
+  },
+  "buttons": {
+    "viewWork": "View My Work",
+    "getInTouch": "Get In Touch",
+    "learnMore": "Learn More",
+    "viewProject": "View Project",
+    "viewCode": "View Code",
+    "sendMessage": "Send Message"
+  },
+  "language": "Language"
+}
